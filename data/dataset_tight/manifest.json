@@ -1,0 +1,41 @@
+{
+  "splits": {
+    "train": {
+      "directory": "train",
+      "images": 20880,
+      "attempts": 22037,
+      "keep_rate": 0.947,
+      "seconds": 354.0,
+      "occluded_fields": 3256
+    },
+    "valid": {
+      "directory": "validation",
+      "images": 2040,
+      "attempts": 2143,
+      "keep_rate": 0.952,
+      "seconds": 38.8,
+      "occluded_fields": 360
+    },
+    "ood": {
+      "directory": "test",
+      "images": 1080,
+      "attempts": 1137,
+      "keep_rate": 0.95,
+      "seconds": 22.1,
+      "occluded_fields": 170
+    }
+  },
+  "size": 896,
+  "seed": 1234,
+  "n_requested": 24000,
+  "normalizer": {
+    "train": {
+      "examples": 20825,
+      "from_vision_ocr": 10393
+    },
+    "valid": {
+      "examples": 3108,
+      "from_vision_ocr": 1564
+    }
+  }
+}
