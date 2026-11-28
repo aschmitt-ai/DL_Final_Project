@@ -1,0 +1,304 @@
+[95mStarting training..., iterations: 20880[0m
+[96mIter 1: Val loss 0.473, Val took 33.185s[0m
+Iter 80: Train loss [92m0.25623744[0m, Learning Rate 2.210e-05, It/sec 1.006, Tokens/sec 956.184, Trained Tokens 76051, Peak mem 29.768 GB
+Iter 160: Train loss [92m0.05843040[0m, Learning Rate 4.110e-05, It/sec 0.952, Tokens/sec 906.270, Trained Tokens 152179, Peak mem 29.768 GB
+Iter 240: Train loss [92m0.07486899[0m, Learning Rate 6.010e-05, It/sec 0.924, Tokens/sec 881.197, Trained Tokens 228438, Peak mem 29.768 GB
+Iter 320: Train loss [92m0.10822850[0m, Learning Rate 7.910e-05, It/sec 0.922, Tokens/sec 877.075, Trained Tokens 304543, Peak mem 29.768 GB
+Iter 400: Train loss [92m0.08465245[0m, Learning Rate 9.810e-05, It/sec 0.918, Tokens/sec 873.126, Trained Tokens 380640, Peak mem 29.768 GB
+Iter 480: Train loss [92m0.06406474[0m, Learning Rate 1.000e-04, It/sec 0.920, Tokens/sec 873.403, Trained Tokens 456628, Peak mem 29.768 GB
+Iter 560: Train loss [92m0.06897675[0m, Learning Rate 9.999e-05, It/sec 0.915, Tokens/sec 871.830, Trained Tokens 532834, Peak mem 29.768 GB
+Iter 640: Train loss [92m0.08043875[0m, Learning Rate 9.997e-05, It/sec 0.913, Tokens/sec 868.948, Trained Tokens 608975, Peak mem 29.768 GB
+Iter 720: Train loss [92m0.04577194[0m, Learning Rate 9.995e-05, It/sec 0.913, Tokens/sec 868.642, Trained Tokens 685110, Peak mem 29.768 GB
+[96mIter 800: Val loss 0.065, Val took 40.339s[0m
+Iter 800: Train loss [92m0.05212638[0m, Learning Rate 9.991e-05, It/sec 0.914, Tokens/sec 870.392, Trained Tokens 761273, Peak mem 29.768 GB
+Iter 880: Train loss [92m0.05507140[0m, Learning Rate 9.988e-05, It/sec 0.906, Tokens/sec 861.155, Trained Tokens 837295, Peak mem 29.768 GB
+Iter 960: Train loss [92m0.06672028[0m, Learning Rate 9.983e-05, It/sec 0.905, Tokens/sec 859.115, Trained Tokens 913273, Peak mem 29.768 GB
+Iter 1040: Train loss [92m0.04317065[0m, Learning Rate 9.978e-05, It/sec 0.911, Tokens/sec 867.085, Trained Tokens 989393, Peak mem 29.768 GB
+Iter 1120: Train loss [92m0.08508012[0m, Learning Rate 9.972e-05, It/sec 0.911, Tokens/sec 867.103, Trained Tokens 1065532, Peak mem 29.768 GB
+Iter 1200: Train loss [92m0.05135106[0m, Learning Rate 9.965e-05, It/sec 0.905, Tokens/sec 861.235, Trained Tokens 1141636, Peak mem 29.770 GB
+Iter 1280: Train loss [92m0.04556192[0m, Learning Rate 9.958e-05, It/sec 0.902, Tokens/sec 857.337, Trained Tokens 1217683, Peak mem 29.770 GB
+Iter 1360: Train loss [92m0.05090283[0m, Learning Rate 9.949e-05, It/sec 0.895, Tokens/sec 852.233, Trained Tokens 1293825, Peak mem 29.770 GB
+Iter 1440: Train loss [92m0.04154383[0m, Learning Rate 9.941e-05, It/sec 0.879, Tokens/sec 836.724, Trained Tokens 1369943, Peak mem 29.770 GB
+Iter 1520: Train loss [92m0.03511297[0m, Learning Rate 9.931e-05, It/sec 0.892, Tokens/sec 848.557, Trained Tokens 1446066, Peak mem 29.770 GB
+[96mIter 1600: Val loss 0.060, Val took 40.679s[0m
+Iter 1600: Train loss [92m0.04237616[0m, Learning Rate 9.921e-05, It/sec 0.900, Tokens/sec 857.070, Trained Tokens 1522225, Peak mem 29.770 GB
+[94mIter 1600: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0001600_adapters.safetensors.[0m
+Iter 1680: Train loss [92m0.04362188[0m, Learning Rate 9.910e-05, It/sec 0.896, Tokens/sec 852.732, Trained Tokens 1598401, Peak mem 29.770 GB
+Iter 1760: Train loss [92m0.05635892[0m, Learning Rate 9.898e-05, It/sec 0.894, Tokens/sec 850.974, Trained Tokens 1674511, Peak mem 29.770 GB
+Iter 1840: Train loss [92m0.03848513[0m, Learning Rate 9.886e-05, It/sec 0.866, Tokens/sec 823.047, Trained Tokens 1750538, Peak mem 29.770 GB
+Iter 1920: Train loss [92m0.06608858[0m, Learning Rate 9.873e-05, It/sec 0.869, Tokens/sec 826.956, Trained Tokens 1826664, Peak mem 29.770 GB
+Iter 2000: Train loss [92m0.04724562[0m, Learning Rate 9.859e-05, It/sec 0.905, Tokens/sec 861.888, Trained Tokens 1902857, Peak mem 29.770 GB
+Iter 2080: Train loss [92m0.04401343[0m, Learning Rate 9.845e-05, It/sec 0.910, Tokens/sec 864.166, Trained Tokens 1978830, Peak mem 29.770 GB
+Iter 2160: Train loss [92m0.03663603[0m, Learning Rate 9.829e-05, It/sec 0.896, Tokens/sec 852.589, Trained Tokens 2054913, Peak mem 29.770 GB
+Iter 2240: Train loss [92m0.04892274[0m, Learning Rate 9.814e-05, It/sec 0.869, Tokens/sec 825.501, Trained Tokens 2130926, Peak mem 29.770 GB
+Iter 2320: Train loss [92m0.05532216[0m, Learning Rate 9.797e-05, It/sec 0.865, Tokens/sec 822.026, Trained Tokens 2206962, Peak mem 29.770 GB
+[96mIter 2400: Val loss 0.061, Val took 42.549s[0m
+Iter 2400: Train loss [92m0.03186837[0m, Learning Rate 9.780e-05, It/sec 0.857, Tokens/sec 815.467, Trained Tokens 2283048, Peak mem 29.770 GB
+Iter 2480: Train loss [92m0.04122483[0m, Learning Rate 9.762e-05, It/sec 0.859, Tokens/sec 816.377, Trained Tokens 2359122, Peak mem 29.770 GB
+Iter 2560: Train loss [92m0.05164931[0m, Learning Rate 9.744e-05, It/sec 0.862, Tokens/sec 820.097, Trained Tokens 2435249, Peak mem 29.770 GB
+Iter 2640: Train loss [92m0.03446139[0m, Learning Rate 9.724e-05, It/sec 0.863, Tokens/sec 821.074, Trained Tokens 2511363, Peak mem 29.770 GB
+Iter 2720: Train loss [92m0.03380322[0m, Learning Rate 9.704e-05, It/sec 0.861, Tokens/sec 819.931, Trained Tokens 2587552, Peak mem 29.770 GB
+Iter 2800: Train loss [92m0.03950397[0m, Learning Rate 9.684e-05, It/sec 0.860, Tokens/sec 818.996, Trained Tokens 2663762, Peak mem 29.770 GB
+Iter 2880: Train loss [92m0.03634694[0m, Learning Rate 9.663e-05, It/sec 0.860, Tokens/sec 817.109, Trained Tokens 2739784, Peak mem 29.770 GB
+Iter 2960: Train loss [92m0.05086312[0m, Learning Rate 9.641e-05, It/sec 0.859, Tokens/sec 817.727, Trained Tokens 2815960, Peak mem 29.770 GB
+Iter 3040: Train loss [92m0.04596394[0m, Learning Rate 9.618e-05, It/sec 0.871, Tokens/sec 828.184, Trained Tokens 2892020, Peak mem 29.770 GB
+Iter 3120: Train loss [92m0.05100652[0m, Learning Rate 9.595e-05, It/sec 0.893, Tokens/sec 847.702, Trained Tokens 2967996, Peak mem 29.770 GB
+[96mIter 3200: Val loss 0.054, Val took 40.934s[0m
+Iter 3200: Train loss [92m0.04074839[0m, Learning Rate 9.571e-05, It/sec 0.898, Tokens/sec 854.132, Trained Tokens 3044109, Peak mem 29.770 GB
+[94mIter 3200: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0003200_adapters.safetensors.[0m
+Iter 3280: Train loss [92m0.03180469[0m, Learning Rate 9.546e-05, It/sec 0.869, Tokens/sec 826.976, Trained Tokens 3120200, Peak mem 29.770 GB
+Iter 3360: Train loss [92m0.03095204[0m, Learning Rate 9.521e-05, It/sec 0.869, Tokens/sec 825.557, Trained Tokens 3196215, Peak mem 29.770 GB
+Iter 3440: Train loss [92m0.04671724[0m, Learning Rate 9.495e-05, It/sec 0.872, Tokens/sec 830.926, Trained Tokens 3272413, Peak mem 29.770 GB
+Iter 3520: Train loss [92m0.03208517[0m, Learning Rate 9.469e-05, It/sec 0.873, Tokens/sec 831.661, Trained Tokens 3348593, Peak mem 29.770 GB
+Iter 3600: Train loss [92m0.06799431[0m, Learning Rate 9.442e-05, It/sec 0.886, Tokens/sec 842.597, Trained Tokens 3424678, Peak mem 29.770 GB
+Iter 3680: Train loss [92m0.04402728[0m, Learning Rate 9.414e-05, It/sec 0.894, Tokens/sec 850.684, Trained Tokens 3500763, Peak mem 29.770 GB
+Iter 3760: Train loss [92m0.03917699[0m, Learning Rate 9.386e-05, It/sec 0.899, Tokens/sec 855.026, Trained Tokens 3576820, Peak mem 29.770 GB
+Iter 3840: Train loss [92m0.04961019[0m, Learning Rate 9.357e-05, It/sec 0.898, Tokens/sec 855.185, Trained Tokens 3653003, Peak mem 29.770 GB
+Iter 3920: Train loss [92m0.03607271[0m, Learning Rate 9.327e-05, It/sec 0.893, Tokens/sec 849.532, Trained Tokens 3729124, Peak mem 29.770 GB
+[96mIter 4000: Val loss 0.051, Val took 41.657s[0m
+Iter 4000: Train loss [92m0.04041598[0m, Learning Rate 9.297e-05, It/sec 0.898, Tokens/sec 854.214, Trained Tokens 3805232, Peak mem 29.770 GB
+Iter 4080: Train loss [92m0.03742812[0m, Learning Rate 9.266e-05, It/sec 0.862, Tokens/sec 820.616, Trained Tokens 3881400, Peak mem 29.770 GB
+Iter 4160: Train loss [92m0.02513506[0m, Learning Rate 9.235e-05, It/sec 0.859, Tokens/sec 816.566, Trained Tokens 3957444, Peak mem 29.770 GB
+Iter 4240: Train loss [92m0.02777584[0m, Learning Rate 9.203e-05, It/sec 0.876, Tokens/sec 833.783, Trained Tokens 4033581, Peak mem 29.770 GB
+Iter 4320: Train loss [92m0.04515804[0m, Learning Rate 9.170e-05, It/sec 0.876, Tokens/sec 833.233, Trained Tokens 4109644, Peak mem 29.770 GB
+Iter 4400: Train loss [92m0.04325944[0m, Learning Rate 9.137e-05, It/sec 0.872, Tokens/sec 828.270, Trained Tokens 4185656, Peak mem 29.770 GB
+Iter 4480: Train loss [92m0.03772973[0m, Learning Rate 9.103e-05, It/sec 0.869, Tokens/sec 826.649, Trained Tokens 4261714, Peak mem 29.770 GB
+Iter 4560: Train loss [92m0.04023350[0m, Learning Rate 9.069e-05, It/sec 0.868, Tokens/sec 826.465, Trained Tokens 4337922, Peak mem 29.770 GB
+Iter 4640: Train loss [92m0.04044484[0m, Learning Rate 9.034e-05, It/sec 0.874, Tokens/sec 831.402, Trained Tokens 4414028, Peak mem 29.770 GB
+Iter 4720: Train loss [92m0.03899042[0m, Learning Rate 8.998e-05, It/sec 0.903, Tokens/sec 859.453, Trained Tokens 4490167, Peak mem 29.770 GB
+[96mIter 4800: Val loss 0.049, Val took 40.518s[0m
+Iter 4800: Train loss [92m0.03909010[0m, Learning Rate 8.962e-05, It/sec 0.910, Tokens/sec 866.298, Trained Tokens 4566291, Peak mem 29.770 GB
+[94mIter 4800: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0004800_adapters.safetensors.[0m
+Iter 4880: Train loss [92m0.03645899[0m, Learning Rate 8.925e-05, It/sec 0.906, Tokens/sec 863.111, Trained Tokens 4642478, Peak mem 29.770 GB
+Iter 4960: Train loss [92m0.04254369[0m, Learning Rate 8.888e-05, It/sec 0.909, Tokens/sec 863.101, Trained Tokens 4718456, Peak mem 29.770 GB
+Iter 5040: Train loss [92m0.04401674[0m, Learning Rate 8.851e-05, It/sec 0.908, Tokens/sec 864.197, Trained Tokens 4794560, Peak mem 29.770 GB
+Iter 5120: Train loss [92m0.04307784[0m, Learning Rate 8.812e-05, It/sec 0.909, Tokens/sec 864.435, Trained Tokens 4870638, Peak mem 29.770 GB
+Iter 5200: Train loss [92m0.05222934[0m, Learning Rate 8.773e-05, It/sec 0.908, Tokens/sec 864.714, Trained Tokens 4946865, Peak mem 29.770 GB
+Iter 5280: Train loss [92m0.04923942[0m, Learning Rate 8.734e-05, It/sec 0.910, Tokens/sec 863.354, Trained Tokens 5022800, Peak mem 29.770 GB
+Iter 5360: Train loss [92m0.03453596[0m, Learning Rate 8.694e-05, It/sec 0.908, Tokens/sec 863.834, Trained Tokens 5098913, Peak mem 29.770 GB
+Iter 5440: Train loss [92m0.04153427[0m, Learning Rate 8.654e-05, It/sec 0.906, Tokens/sec 862.189, Trained Tokens 5175062, Peak mem 29.770 GB
+Iter 5520: Train loss [92m0.02756986[0m, Learning Rate 8.613e-05, It/sec 0.910, Tokens/sec 865.548, Trained Tokens 5251161, Peak mem 29.770 GB
+[96mIter 5600: Val loss 0.045, Val took 40.531s[0m
+Iter 5600: Train loss [92m0.03098249[0m, Learning Rate 8.571e-05, It/sec 0.909, Tokens/sec 863.182, Trained Tokens 5327168, Peak mem 29.770 GB
+Iter 5680: Train loss [92m0.03852451[0m, Learning Rate 8.530e-05, It/sec 0.910, Tokens/sec 865.388, Trained Tokens 5403284, Peak mem 29.770 GB
+Iter 5760: Train loss [92m0.03504480[0m, Learning Rate 8.487e-05, It/sec 0.908, Tokens/sec 863.866, Trained Tokens 5479385, Peak mem 29.770 GB
+Iter 5840: Train loss [92m0.03274964[0m, Learning Rate 8.444e-05, It/sec 0.912, Tokens/sec 867.255, Trained Tokens 5555476, Peak mem 29.770 GB
+Iter 5920: Train loss [92m0.03978094[0m, Learning Rate 8.401e-05, It/sec 0.912, Tokens/sec 868.173, Trained Tokens 5631628, Peak mem 29.770 GB
+Iter 6000: Train loss [92m0.03314897[0m, Learning Rate 8.357e-05, It/sec 0.915, Tokens/sec 868.298, Trained Tokens 5707573, Peak mem 29.770 GB
+Iter 6080: Train loss [92m0.04245717[0m, Learning Rate 8.313e-05, It/sec 0.916, Tokens/sec 869.235, Trained Tokens 5783506, Peak mem 29.770 GB
+Iter 6160: Train loss [92m0.02812876[0m, Learning Rate 8.268e-05, It/sec 0.914, Tokens/sec 870.393, Trained Tokens 5859665, Peak mem 29.770 GB
+Iter 6240: Train loss [92m0.03592561[0m, Learning Rate 8.223e-05, It/sec 0.916, Tokens/sec 869.880, Trained Tokens 5935632, Peak mem 29.770 GB
+Iter 6320: Train loss [92m0.02108270[0m, Learning Rate 8.177e-05, It/sec 0.913, Tokens/sec 870.043, Trained Tokens 6011889, Peak mem 29.770 GB
+[96mIter 6400: Val loss 0.045, Val took 40.056s[0m
+Iter 6400: Train loss [92m0.03229498[0m, Learning Rate 8.131e-05, It/sec 0.916, Tokens/sec 869.473, Trained Tokens 6087836, Peak mem 29.770 GB
+[94mIter 6400: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0006400_adapters.safetensors.[0m
+Iter 6480: Train loss [92m0.03747066[0m, Learning Rate 8.084e-05, It/sec 0.919, Tokens/sec 875.140, Trained Tokens 6164002, Peak mem 29.770 GB
+Iter 6560: Train loss [92m0.03241261[0m, Learning Rate 8.037e-05, It/sec 0.918, Tokens/sec 874.018, Trained Tokens 6240186, Peak mem 29.770 GB
+Iter 6640: Train loss [92m0.04650598[0m, Learning Rate 7.990e-05, It/sec 0.922, Tokens/sec 876.663, Trained Tokens 6316249, Peak mem 29.770 GB
+Iter 6720: Train loss [92m0.03066024[0m, Learning Rate 7.942e-05, It/sec 0.922, Tokens/sec 876.572, Trained Tokens 6392346, Peak mem 29.770 GB
+Iter 6800: Train loss [92m0.04339571[0m, Learning Rate 7.894e-05, It/sec 0.921, Tokens/sec 876.722, Trained Tokens 6468520, Peak mem 29.770 GB
+Iter 6880: Train loss [92m0.03205806[0m, Learning Rate 7.845e-05, It/sec 0.920, Tokens/sec 875.811, Trained Tokens 6544664, Peak mem 29.770 GB
+Iter 6960: Train loss [92m0.02206151[0m, Learning Rate 7.796e-05, It/sec 0.924, Tokens/sec 878.340, Trained Tokens 6620708, Peak mem 29.770 GB
+Iter 7040: Train loss [92m0.03874326[0m, Learning Rate 7.747e-05, It/sec 0.926, Tokens/sec 880.306, Trained Tokens 6696748, Peak mem 29.770 GB
+Iter 7120: Train loss [92m0.02473543[0m, Learning Rate 7.697e-05, It/sec 0.927, Tokens/sec 881.570, Trained Tokens 6772851, Peak mem 29.770 GB
+[96mIter 7200: Val loss 0.045, Val took 39.568s[0m
+Iter 7200: Train loss [92m0.03239596[0m, Learning Rate 7.647e-05, It/sec 0.925, Tokens/sec 880.269, Trained Tokens 6849022, Peak mem 29.770 GB
+Iter 7280: Train loss [92m0.02868318[0m, Learning Rate 7.596e-05, It/sec 0.925, Tokens/sec 880.339, Trained Tokens 6925143, Peak mem 29.770 GB
+Iter 7360: Train loss [92m0.03810822[0m, Learning Rate 7.545e-05, It/sec 0.927, Tokens/sec 880.496, Trained Tokens 7001122, Peak mem 29.770 GB
+Iter 7440: Train loss [92m0.03466277[0m, Learning Rate 7.494e-05, It/sec 0.927, Tokens/sec 882.503, Trained Tokens 7077280, Peak mem 29.770 GB
+Iter 7520: Train loss [92m0.02448745[0m, Learning Rate 7.443e-05, It/sec 0.927, Tokens/sec 882.446, Trained Tokens 7153474, Peak mem 29.770 GB
+Iter 7600: Train loss [92m0.02768815[0m, Learning Rate 7.391e-05, It/sec 0.922, Tokens/sec 878.517, Trained Tokens 7229662, Peak mem 29.770 GB
+Iter 7680: Train loss [92m0.03469321[0m, Learning Rate 7.339e-05, It/sec 0.922, Tokens/sec 877.741, Trained Tokens 7305840, Peak mem 29.770 GB
+Iter 7760: Train loss [92m0.03266331[0m, Learning Rate 7.286e-05, It/sec 0.923, Tokens/sec 877.470, Trained Tokens 7381896, Peak mem 29.770 GB
+Iter 7840: Train loss [92m0.03201701[0m, Learning Rate 7.233e-05, It/sec 0.923, Tokens/sec 876.599, Trained Tokens 7457864, Peak mem 29.770 GB
+Iter 7920: Train loss [92m0.02974375[0m, Learning Rate 7.180e-05, It/sec 0.924, Tokens/sec 877.594, Trained Tokens 7533887, Peak mem 29.770 GB
+[96mIter 8000: Val loss 0.043, Val took 39.713s[0m
+Iter 8000: Train loss [92m0.02085117[0m, Learning Rate 7.127e-05, It/sec 0.922, Tokens/sec 878.433, Trained Tokens 7610117, Peak mem 29.770 GB
+[94mIter 8000: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0008000_adapters.safetensors.[0m
+Iter 8080: Train loss [92m0.03463212[0m, Learning Rate 7.073e-05, It/sec 0.921, Tokens/sec 876.434, Trained Tokens 7686236, Peak mem 29.770 GB
+Iter 8160: Train loss [92m0.03076237[0m, Learning Rate 7.019e-05, It/sec 0.923, Tokens/sec 877.874, Trained Tokens 7762296, Peak mem 29.770 GB
+Iter 8240: Train loss [92m0.03900354[0m, Learning Rate 6.965e-05, It/sec 0.925, Tokens/sec 879.239, Trained Tokens 7838349, Peak mem 29.770 GB
+Iter 8320: Train loss [92m0.03528332[0m, Learning Rate 6.910e-05, It/sec 0.922, Tokens/sec 878.593, Trained Tokens 7914564, Peak mem 29.770 GB
+Iter 8400: Train loss [92m0.03007338[0m, Learning Rate 6.856e-05, It/sec 0.924, Tokens/sec 877.692, Trained Tokens 7990543, Peak mem 29.770 GB
+Iter 8480: Train loss [92m0.02766858[0m, Learning Rate 6.801e-05, It/sec 0.908, Tokens/sec 864.017, Trained Tokens 8066643, Peak mem 29.770 GB
+Iter 8560: Train loss [92m0.04288740[0m, Learning Rate 6.746e-05, It/sec 0.910, Tokens/sec 865.760, Trained Tokens 8142777, Peak mem 29.770 GB
+Iter 8640: Train loss [92m0.02121792[0m, Learning Rate 6.690e-05, It/sec 0.909, Tokens/sec 864.370, Trained Tokens 8218847, Peak mem 29.770 GB
+Iter 8720: Train loss [92m0.03295113[0m, Learning Rate 6.634e-05, It/sec 0.907, Tokens/sec 862.916, Trained Tokens 8294940, Peak mem 29.770 GB
+[96mIter 8800: Val loss 0.040, Val took 40.765s[0m
+Iter 8800: Train loss [92m0.02511448[0m, Learning Rate 6.579e-05, It/sec 0.909, Tokens/sec 864.586, Trained Tokens 8371069, Peak mem 29.770 GB
+Iter 8880: Train loss [92m0.03226697[0m, Learning Rate 6.523e-05, It/sec 0.904, Tokens/sec 860.714, Trained Tokens 8447213, Peak mem 29.770 GB
+Iter 8960: Train loss [92m0.04143298[0m, Learning Rate 6.466e-05, It/sec 0.908, Tokens/sec 861.938, Trained Tokens 8523192, Peak mem 29.770 GB
+Iter 9040: Train loss [92m0.02655076[0m, Learning Rate 6.410e-05, It/sec 0.916, Tokens/sec 872.135, Trained Tokens 8599341, Peak mem 29.770 GB
+Iter 9120: Train loss [92m0.04024560[0m, Learning Rate 6.353e-05, It/sec 0.921, Tokens/sec 874.931, Trained Tokens 8675365, Peak mem 29.770 GB
+Iter 9200: Train loss [92m0.02591709[0m, Learning Rate 6.296e-05, It/sec 0.924, Tokens/sec 876.610, Trained Tokens 8751302, Peak mem 29.770 GB
+Iter 9280: Train loss [92m0.03182532[0m, Learning Rate 6.239e-05, It/sec 0.922, Tokens/sec 878.131, Trained Tokens 8827508, Peak mem 29.770 GB
+Iter 9360: Train loss [92m0.03725645[0m, Learning Rate 6.182e-05, It/sec 0.922, Tokens/sec 877.143, Trained Tokens 8903616, Peak mem 29.770 GB
+Iter 9440: Train loss [92m0.02896908[0m, Learning Rate 6.125e-05, It/sec 0.924, Tokens/sec 879.680, Trained Tokens 8979792, Peak mem 29.770 GB
+Iter 9520: Train loss [92m0.04429961[0m, Learning Rate 6.068e-05, It/sec 0.926, Tokens/sec 880.877, Trained Tokens 9055890, Peak mem 29.770 GB
+[96mIter 9600: Val loss 0.040, Val took 39.564s[0m
+Iter 9600: Train loss [92m0.04265049[0m, Learning Rate 6.010e-05, It/sec 0.924, Tokens/sec 879.548, Trained Tokens 9132021, Peak mem 29.770 GB
+[94mIter 9600: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0009600_adapters.safetensors.[0m
+Iter 9680: Train loss [92m0.02960459[0m, Learning Rate 5.953e-05, It/sec 0.927, Tokens/sec 882.077, Trained Tokens 9208163, Peak mem 29.770 GB
+Iter 9760: Train loss [92m0.04495109[0m, Learning Rate 5.895e-05, It/sec 0.929, Tokens/sec 884.037, Trained Tokens 9284304, Peak mem 29.770 GB
+Iter 9840: Train loss [92m0.02862003[0m, Learning Rate 5.837e-05, It/sec 0.933, Tokens/sec 887.484, Trained Tokens 9360407, Peak mem 29.770 GB
+Iter 9920: Train loss [92m0.02515157[0m, Learning Rate 5.779e-05, It/sec 0.934, Tokens/sec 887.434, Trained Tokens 9436455, Peak mem 29.770 GB
+Iter 10000: Train loss [92m0.03177133[0m, Learning Rate 5.721e-05, It/sec 0.934, Tokens/sec 887.522, Trained Tokens 9512461, Peak mem 29.770 GB
+Iter 10080: Train loss [92m0.04242730[0m, Learning Rate 5.663e-05, It/sec 0.936, Tokens/sec 890.105, Trained Tokens 9588538, Peak mem 29.770 GB
+Iter 10160: Train loss [92m0.03923434[0m, Learning Rate 5.605e-05, It/sec 0.933, Tokens/sec 888.066, Trained Tokens 9664716, Peak mem 29.770 GB
+Iter 10240: Train loss [92m0.02934705[0m, Learning Rate 5.547e-05, It/sec 0.938, Tokens/sec 890.873, Trained Tokens 9740723, Peak mem 29.770 GB
+Iter 10320: Train loss [92m0.02905785[0m, Learning Rate 5.489e-05, It/sec 0.935, Tokens/sec 890.158, Trained Tokens 9816870, Peak mem 29.770 GB
+[96mIter 10400: Val loss 0.041, Val took 39.169s[0m
+Iter 10400: Train loss [92m0.03303300[0m, Learning Rate 5.431e-05, It/sec 0.935, Tokens/sec 887.981, Trained Tokens 9892885, Peak mem 29.770 GB
+Iter 10480: Train loss [92m0.02201527[0m, Learning Rate 5.372e-05, It/sec 0.933, Tokens/sec 886.246, Trained Tokens 9968894, Peak mem 29.770 GB
+Iter 10560: Train loss [92m0.02401073[0m, Learning Rate 5.314e-05, It/sec 0.929, Tokens/sec 884.576, Trained Tokens 10045108, Peak mem 29.770 GB
+Iter 10640: Train loss [92m0.02091959[0m, Learning Rate 5.256e-05, It/sec 0.931, Tokens/sec 886.554, Trained Tokens 10121314, Peak mem 29.770 GB
+Iter 10720: Train loss [92m0.03398168[0m, Learning Rate 5.198e-05, It/sec 0.932, Tokens/sec 887.262, Trained Tokens 10197443, Peak mem 29.770 GB
+Iter 10800: Train loss [92m0.02868981[0m, Learning Rate 5.139e-05, It/sec 0.928, Tokens/sec 884.476, Trained Tokens 10273666, Peak mem 29.770 GB
+Iter 10880: Train loss [92m0.02637011[0m, Learning Rate 5.081e-05, It/sec 0.923, Tokens/sec 876.623, Trained Tokens 10349610, Peak mem 29.770 GB
+Iter 10960: Train loss [92m0.03261506[0m, Learning Rate 5.023e-05, It/sec 0.931, Tokens/sec 885.565, Trained Tokens 10425692, Peak mem 29.770 GB
+Iter 11040: Train loss [92m0.03237114[0m, Learning Rate 4.965e-05, It/sec 0.934, Tokens/sec 888.054, Trained Tokens 10501789, Peak mem 29.770 GB
+Iter 11120: Train loss [92m0.02168121[0m, Learning Rate 4.906e-05, It/sec 0.935, Tokens/sec 888.890, Trained Tokens 10577824, Peak mem 29.770 GB
+[96mIter 11200: Val loss 0.039, Val took 39.441s[0m
+Iter 11200: Train loss [92m0.03072876[0m, Learning Rate 4.848e-05, It/sec 0.931, Tokens/sec 887.498, Trained Tokens 10654075, Peak mem 29.770 GB
+[94mIter 11200: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0011200_adapters.safetensors.[0m
+Iter 11280: Train loss [92m0.03358258[0m, Learning Rate 4.790e-05, It/sec 0.929, Tokens/sec 883.943, Trained Tokens 10730183, Peak mem 29.770 GB
+Iter 11360: Train loss [92m0.02913148[0m, Learning Rate 4.732e-05, It/sec 0.930, Tokens/sec 882.425, Trained Tokens 10806126, Peak mem 29.770 GB
+Iter 11440: Train loss [92m0.03229530[0m, Learning Rate 4.674e-05, It/sec 0.928, Tokens/sec 881.729, Trained Tokens 10882136, Peak mem 29.770 GB
+Iter 11520: Train loss [92m0.01865088[0m, Learning Rate 4.617e-05, It/sec 0.928, Tokens/sec 883.089, Trained Tokens 10958253, Peak mem 29.770 GB
+Iter 11600: Train loss [92m0.02913489[0m, Learning Rate 4.559e-05, It/sec 0.928, Tokens/sec 883.056, Trained Tokens 11034402, Peak mem 29.770 GB
+Iter 11680: Train loss [92m0.03243030[0m, Learning Rate 4.501e-05, It/sec 0.925, Tokens/sec 879.366, Trained Tokens 11110495, Peak mem 29.770 GB
+Iter 11760: Train loss [92m0.03159765[0m, Learning Rate 4.444e-05, It/sec 0.924, Tokens/sec 878.611, Trained Tokens 11186586, Peak mem 29.770 GB
+Iter 11840: Train loss [92m0.02975922[0m, Learning Rate 4.386e-05, It/sec 0.926, Tokens/sec 880.826, Trained Tokens 11262705, Peak mem 29.770 GB
+Iter 11920: Train loss [92m0.03040156[0m, Learning Rate 4.329e-05, It/sec 0.928, Tokens/sec 882.421, Trained Tokens 11338735, Peak mem 29.770 GB
+[96mIter 12000: Val loss 0.039, Val took 39.493s[0m
+Iter 12000: Train loss [92m0.03072803[0m, Learning Rate 4.272e-05, It/sec 0.928, Tokens/sec 882.354, Trained Tokens 11414819, Peak mem 29.770 GB
+Iter 12080: Train loss [92m0.02317635[0m, Learning Rate 4.215e-05, It/sec 0.928, Tokens/sec 882.930, Trained Tokens 11490918, Peak mem 29.770 GB
+Iter 12160: Train loss [92m0.02484728[0m, Learning Rate 4.158e-05, It/sec 0.932, Tokens/sec 884.843, Trained Tokens 11566867, Peak mem 29.770 GB
+Iter 12240: Train loss [92m0.02828787[0m, Learning Rate 4.101e-05, It/sec 0.933, Tokens/sec 886.346, Trained Tokens 11642846, Peak mem 29.770 GB
+Iter 12320: Train loss [92m0.04311684[0m, Learning Rate 4.045e-05, It/sec 0.930, Tokens/sec 885.595, Trained Tokens 11719014, Peak mem 29.770 GB
+Iter 12400: Train loss [92m0.04682296[0m, Learning Rate 3.989e-05, It/sec 0.932, Tokens/sec 887.056, Trained Tokens 11795169, Peak mem 29.770 GB
+Iter 12480: Train loss [92m0.02447832[0m, Learning Rate 3.933e-05, It/sec 0.934, Tokens/sec 888.434, Trained Tokens 11871304, Peak mem 29.770 GB
+Iter 12560: Train loss [92m0.03199633[0m, Learning Rate 3.877e-05, It/sec 0.936, Tokens/sec 888.989, Trained Tokens 11947296, Peak mem 29.770 GB
+Iter 12640: Train loss [92m0.03229706[0m, Learning Rate 3.821e-05, It/sec 0.937, Tokens/sec 890.278, Trained Tokens 12023340, Peak mem 29.770 GB
+Iter 12720: Train loss [92m0.02413613[0m, Learning Rate 3.766e-05, It/sec 0.935, Tokens/sec 890.773, Trained Tokens 12099524, Peak mem 29.770 GB
+[96mIter 12800: Val loss 0.040, Val took 38.881s[0m
+Iter 12800: Train loss [92m0.02294081[0m, Learning Rate 3.710e-05, It/sec 0.939, Tokens/sec 892.558, Trained Tokens 12175593, Peak mem 29.770 GB
+[94mIter 12800: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0012800_adapters.safetensors.[0m
+Iter 12880: Train loss [92m0.02823840[0m, Learning Rate 3.655e-05, It/sec 0.937, Tokens/sec 891.869, Trained Tokens 12251704, Peak mem 29.770 GB
+Iter 12960: Train loss [92m0.03303262[0m, Learning Rate 3.600e-05, It/sec 0.938, Tokens/sec 892.498, Trained Tokens 12327849, Peak mem 29.770 GB
+Iter 13040: Train loss [92m0.03125508[0m, Learning Rate 3.546e-05, It/sec 0.940, Tokens/sec 892.298, Trained Tokens 12403770, Peak mem 29.770 GB
+Iter 13120: Train loss [92m0.04206091[0m, Learning Rate 3.492e-05, It/sec 0.940, Tokens/sec 894.447, Trained Tokens 12479917, Peak mem 29.770 GB
+Iter 13200: Train loss [92m0.04272595[0m, Learning Rate 3.438e-05, It/sec 0.940, Tokens/sec 894.958, Trained Tokens 12556122, Peak mem 29.770 GB
+Iter 13280: Train loss [92m0.02055636[0m, Learning Rate 3.384e-05, It/sec 0.938, Tokens/sec 892.825, Trained Tokens 12632245, Peak mem 29.770 GB
+Iter 13360: Train loss [92m0.03479484[0m, Learning Rate 3.330e-05, It/sec 0.941, Tokens/sec 893.005, Trained Tokens 12708179, Peak mem 29.770 GB
+Iter 13440: Train loss [92m0.03079033[0m, Learning Rate 3.277e-05, It/sec 0.939, Tokens/sec 894.053, Trained Tokens 12784345, Peak mem 29.770 GB
+Iter 13520: Train loss [92m0.03184348[0m, Learning Rate 3.224e-05, It/sec 0.940, Tokens/sec 893.852, Trained Tokens 12860399, Peak mem 29.770 GB
+[96mIter 13600: Val loss 0.039, Val took 38.691s[0m
+Iter 13600: Train loss [92m0.02264827[0m, Learning Rate 3.172e-05, It/sec 0.941, Tokens/sec 895.529, Trained Tokens 12936562, Peak mem 29.770 GB
+Iter 13680: Train loss [92m0.02961409[0m, Learning Rate 3.120e-05, It/sec 0.938, Tokens/sec 893.814, Trained Tokens 13012782, Peak mem 29.770 GB
+Iter 13760: Train loss [92m0.02222457[0m, Learning Rate 3.068e-05, It/sec 0.939, Tokens/sec 893.159, Trained Tokens 13088853, Peak mem 29.770 GB
+Iter 13840: Train loss [92m0.02475034[0m, Learning Rate 3.016e-05, It/sec 0.941, Tokens/sec 893.818, Trained Tokens 13164825, Peak mem 29.770 GB
+Iter 13920: Train loss [92m0.03154782[0m, Learning Rate 2.965e-05, It/sec 0.941, Tokens/sec 895.559, Trained Tokens 13240969, Peak mem 29.770 GB
+Iter 14000: Train loss [92m0.02350981[0m, Learning Rate 2.914e-05, It/sec 0.939, Tokens/sec 893.889, Trained Tokens 13317122, Peak mem 29.770 GB
+Iter 14080: Train loss [92m0.02051859[0m, Learning Rate 2.863e-05, It/sec 0.942, Tokens/sec 895.639, Trained Tokens 13393205, Peak mem 29.770 GB
+Iter 14160: Train loss [92m0.03637792[0m, Learning Rate 2.813e-05, It/sec 0.942, Tokens/sec 895.014, Trained Tokens 13469251, Peak mem 29.770 GB
+Iter 14240: Train loss [92m0.03169486[0m, Learning Rate 2.763e-05, It/sec 0.944, Tokens/sec 897.143, Trained Tokens 13545297, Peak mem 29.770 GB
+Iter 14320: Train loss [92m0.03120024[0m, Learning Rate 2.714e-05, It/sec 0.941, Tokens/sec 896.638, Trained Tokens 13621500, Peak mem 29.770 GB
+[96mIter 14400: Val loss 0.037, Val took 38.609s[0m
+Iter 14400: Train loss [92m0.03731906[0m, Learning Rate 2.665e-05, It/sec 0.942, Tokens/sec 895.465, Trained Tokens 13697520, Peak mem 29.770 GB
+[94mIter 14400: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0014400_adapters.safetensors.[0m
+Iter 14480: Train loss [92m0.02324592[0m, Learning Rate 2.616e-05, It/sec 0.939, Tokens/sec 893.585, Trained Tokens 13773615, Peak mem 29.770 GB
+Iter 14560: Train loss [92m0.02644240[0m, Learning Rate 2.568e-05, It/sec 0.941, Tokens/sec 894.898, Trained Tokens 13849695, Peak mem 29.770 GB
+Iter 14640: Train loss [92m0.02603689[0m, Learning Rate 2.520e-05, It/sec 0.941, Tokens/sec 894.445, Trained Tokens 13925746, Peak mem 29.770 GB
+Iter 14720: Train loss [92m0.02553447[0m, Learning Rate 2.472e-05, It/sec 0.942, Tokens/sec 895.480, Trained Tokens 14001820, Peak mem 29.770 GB
+Iter 14800: Train loss [92m0.02289906[0m, Learning Rate 2.425e-05, It/sec 0.941, Tokens/sec 896.290, Trained Tokens 14077997, Peak mem 29.770 GB
+Iter 14880: Train loss [92m0.02873013[0m, Learning Rate 2.378e-05, It/sec 0.942, Tokens/sec 894.202, Trained Tokens 14153959, Peak mem 29.770 GB
+Iter 14960: Train loss [92m0.03690577[0m, Learning Rate 2.332e-05, It/sec 0.940, Tokens/sec 893.513, Trained Tokens 14229984, Peak mem 29.770 GB
+Iter 15040: Train loss [92m0.03392763[0m, Learning Rate 2.286e-05, It/sec 0.942, Tokens/sec 894.672, Trained Tokens 14305971, Peak mem 29.770 GB
+Iter 15120: Train loss [92m0.02561272[0m, Learning Rate 2.241e-05, It/sec 0.940, Tokens/sec 894.732, Trained Tokens 14382083, Peak mem 29.770 GB
+[96mIter 15200: Val loss 0.038, Val took 38.984s[0m
+Iter 15200: Train loss [92m0.02649878[0m, Learning Rate 2.196e-05, It/sec 0.941, Tokens/sec 895.641, Trained Tokens 14458230, Peak mem 29.770 GB
+Iter 15280: Train loss [92m0.02325753[0m, Learning Rate 2.152e-05, It/sec 0.939, Tokens/sec 894.315, Trained Tokens 14534396, Peak mem 29.770 GB
+Iter 15360: Train loss [92m0.02170421[0m, Learning Rate 2.108e-05, It/sec 0.939, Tokens/sec 893.471, Trained Tokens 14610532, Peak mem 29.770 GB
+Iter 15440: Train loss [92m0.02152617[0m, Learning Rate 2.064e-05, It/sec 0.941, Tokens/sec 895.472, Trained Tokens 14686630, Peak mem 29.770 GB
+Iter 15520: Train loss [92m0.02132141[0m, Learning Rate 2.021e-05, It/sec 0.939, Tokens/sec 894.797, Trained Tokens 14762841, Peak mem 29.770 GB
+Iter 15600: Train loss [92m0.02386085[0m, Learning Rate 1.979e-05, It/sec 0.940, Tokens/sec 894.068, Trained Tokens 14838910, Peak mem 29.770 GB
+Iter 15680: Train loss [92m0.02408274[0m, Learning Rate 1.937e-05, It/sec 0.937, Tokens/sec 891.759, Trained Tokens 14915013, Peak mem 29.770 GB
+Iter 15760: Train loss [92m0.01505115[0m, Learning Rate 1.895e-05, It/sec 0.937, Tokens/sec 891.504, Trained Tokens 14991117, Peak mem 29.770 GB
+Iter 15840: Train loss [92m0.02869782[0m, Learning Rate 1.854e-05, It/sec 0.938, Tokens/sec 891.155, Trained Tokens 15067142, Peak mem 29.770 GB
+Iter 15920: Train loss [92m0.03791484[0m, Learning Rate 1.814e-05, It/sec 0.936, Tokens/sec 890.812, Trained Tokens 15143267, Peak mem 29.770 GB
+[96mIter 16000: Val loss 0.037, Val took 38.920s[0m
+Iter 16000: Train loss [92m0.01954733[0m, Learning Rate 1.774e-05, It/sec 0.933, Tokens/sec 889.111, Trained Tokens 15219473, Peak mem 29.770 GB
+[94mIter 16000: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0016000_adapters.safetensors.[0m
+Iter 16080: Train loss [92m0.02095675[0m, Learning Rate 1.734e-05, It/sec 0.937, Tokens/sec 890.930, Trained Tokens 15295509, Peak mem 29.770 GB
+Iter 16160: Train loss [92m0.02732772[0m, Learning Rate 1.695e-05, It/sec 0.941, Tokens/sec 894.296, Trained Tokens 15371532, Peak mem 29.770 GB
+Iter 16240: Train loss [92m0.03097665[0m, Learning Rate 1.657e-05, It/sec 0.940, Tokens/sec 894.651, Trained Tokens 15447669, Peak mem 29.770 GB
+Iter 16320: Train loss [92m0.01569242[0m, Learning Rate 1.619e-05, It/sec 0.939, Tokens/sec 894.973, Trained Tokens 15523949, Peak mem 29.770 GB
+Iter 16400: Train loss [92m0.03332022[0m, Learning Rate 1.582e-05, It/sec 0.941, Tokens/sec 894.583, Trained Tokens 15600015, Peak mem 29.770 GB
+Iter 16480: Train loss [92m0.03335412[0m, Learning Rate 1.545e-05, It/sec 0.942, Tokens/sec 895.033, Trained Tokens 15676028, Peak mem 29.770 GB
+Iter 16560: Train loss [92m0.03379374[0m, Learning Rate 1.509e-05, It/sec 0.944, Tokens/sec 896.549, Trained Tokens 15752026, Peak mem 29.770 GB
+Iter 16640: Train loss [92m0.03070904[0m, Learning Rate 1.473e-05, It/sec 0.943, Tokens/sec 897.953, Trained Tokens 15828226, Peak mem 29.770 GB
+Iter 16720: Train loss [92m0.02888951[0m, Learning Rate 1.438e-05, It/sec 0.942, Tokens/sec 895.532, Trained Tokens 15904288, Peak mem 29.770 GB
+[96mIter 16800: Val loss 0.037, Val took 38.748s[0m
+Iter 16800: Train loss [92m0.02422113[0m, Learning Rate 1.404e-05, It/sec 0.943, Tokens/sec 896.803, Trained Tokens 15980363, Peak mem 29.770 GB
+Iter 16880: Train loss [92m0.02533245[0m, Learning Rate 1.370e-05, It/sec 0.944, Tokens/sec 898.343, Trained Tokens 16056481, Peak mem 29.770 GB
+Iter 16960: Train loss [92m0.03049494[0m, Learning Rate 1.337e-05, It/sec 0.942, Tokens/sec 896.984, Trained Tokens 16132667, Peak mem 29.770 GB
+Iter 17040: Train loss [92m0.02901554[0m, Learning Rate 1.304e-05, It/sec 0.944, Tokens/sec 897.259, Trained Tokens 16208685, Peak mem 29.770 GB
+Iter 17120: Train loss [92m0.02515004[0m, Learning Rate 1.272e-05, It/sec 0.945, Tokens/sec 898.906, Trained Tokens 16284800, Peak mem 29.770 GB
+Iter 17200: Train loss [92m0.03085047[0m, Learning Rate 1.240e-05, It/sec 0.944, Tokens/sec 898.516, Trained Tokens 16360961, Peak mem 29.770 GB
+Iter 17280: Train loss [92m0.02321242[0m, Learning Rate 1.209e-05, It/sec 0.944, Tokens/sec 897.791, Trained Tokens 16437029, Peak mem 29.770 GB
+Iter 17360: Train loss [92m0.03137562[0m, Learning Rate 1.179e-05, It/sec 0.939, Tokens/sec 894.057, Trained Tokens 16513198, Peak mem 29.770 GB
+Iter 17440: Train loss [92m0.02959590[0m, Learning Rate 1.149e-05, It/sec 0.939, Tokens/sec 893.370, Trained Tokens 16589350, Peak mem 29.770 GB
+Iter 17520: Train loss [92m0.02549677[0m, Learning Rate 1.120e-05, It/sec 0.937, Tokens/sec 892.662, Trained Tokens 16665533, Peak mem 29.770 GB
+[96mIter 17600: Val loss 0.037, Val took 39.156s[0m
+Iter 17600: Train loss [92m0.02672420[0m, Learning Rate 1.091e-05, It/sec 0.937, Tokens/sec 890.458, Trained Tokens 16741573, Peak mem 29.770 GB
+[94mIter 17600: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0017600_adapters.safetensors.[0m
+Iter 17680: Train loss [92m0.02208336[0m, Learning Rate 1.064e-05, It/sec 0.938, Tokens/sec 892.062, Trained Tokens 16817620, Peak mem 29.770 GB
+Iter 17760: Train loss [92m0.02467641[0m, Learning Rate 1.036e-05, It/sec 0.940, Tokens/sec 893.115, Trained Tokens 16893597, Peak mem 29.770 GB
+Iter 17840: Train loss [92m0.01922422[0m, Learning Rate 1.010e-05, It/sec 0.940, Tokens/sec 894.397, Trained Tokens 16969709, Peak mem 29.770 GB
+Iter 17920: Train loss [92m0.02678421[0m, Learning Rate 9.839e-06, It/sec 0.941, Tokens/sec 895.284, Trained Tokens 17045802, Peak mem 29.770 GB
+Iter 18000: Train loss [92m0.02246497[0m, Learning Rate 9.585e-06, It/sec 0.946, Tokens/sec 897.881, Trained Tokens 17121751, Peak mem 29.770 GB
+Iter 18080: Train loss [92m0.03456771[0m, Learning Rate 9.339e-06, It/sec 0.943, Tokens/sec 896.524, Trained Tokens 17197838, Peak mem 29.770 GB
+Iter 18160: Train loss [92m0.02958770[0m, Learning Rate 9.099e-06, It/sec 0.944, Tokens/sec 897.595, Trained Tokens 17273868, Peak mem 29.770 GB
+Iter 18240: Train loss [92m0.03045322[0m, Learning Rate 8.865e-06, It/sec 0.942, Tokens/sec 896.904, Trained Tokens 17350028, Peak mem 29.770 GB
+Iter 18320: Train loss [92m0.02312644[0m, Learning Rate 8.638e-06, It/sec 0.941, Tokens/sec 896.364, Trained Tokens 17426225, Peak mem 29.770 GB
+[96mIter 18400: Val loss 0.036, Val took 38.851s[0m
+Iter 18400: Train loss [92m0.02358518[0m, Learning Rate 8.418e-06, It/sec 0.942, Tokens/sec 896.467, Trained Tokens 17502371, Peak mem 29.770 GB
+Iter 18480: Train loss [92m0.02923449[0m, Learning Rate 8.204e-06, It/sec 0.943, Tokens/sec 895.609, Trained Tokens 17578376, Peak mem 29.770 GB
+Iter 18560: Train loss [92m0.02333087[0m, Learning Rate 7.997e-06, It/sec 0.941, Tokens/sec 896.259, Trained Tokens 17654554, Peak mem 29.770 GB
+Iter 18640: Train loss [92m0.01859626[0m, Learning Rate 7.796e-06, It/sec 0.943, Tokens/sec 895.123, Trained Tokens 17730530, Peak mem 29.770 GB
+Iter 18720: Train loss [92m0.01890899[0m, Learning Rate 7.603e-06, It/sec 0.935, Tokens/sec 891.561, Trained Tokens 17806825, Peak mem 29.770 GB
+Iter 18800: Train loss [92m0.02776257[0m, Learning Rate 7.416e-06, It/sec 0.938, Tokens/sec 891.619, Trained Tokens 17882859, Peak mem 29.770 GB
+Iter 18880: Train loss [92m0.03194118[0m, Learning Rate 7.236e-06, It/sec 0.935, Tokens/sec 890.254, Trained Tokens 17959007, Peak mem 29.770 GB
+Iter 18960: Train loss [92m0.01733446[0m, Learning Rate 7.062e-06, It/sec 0.934, Tokens/sec 888.943, Trained Tokens 18035160, Peak mem 29.770 GB
+Iter 19040: Train loss [92m0.02717731[0m, Learning Rate 6.896e-06, It/sec 0.936, Tokens/sec 890.261, Trained Tokens 18111217, Peak mem 29.770 GB
+Iter 19120: Train loss [92m0.02416432[0m, Learning Rate 6.736e-06, It/sec 0.936, Tokens/sec 890.381, Trained Tokens 18187300, Peak mem 29.770 GB
+[96mIter 19200: Val loss 0.036, Val took 38.883s[0m
+Iter 19200: Train loss [92m0.01932407[0m, Learning Rate 6.584e-06, It/sec 0.938, Tokens/sec 891.465, Trained Tokens 18263328, Peak mem 29.770 GB
+[94mIter 19200: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0019200_adapters.safetensors.[0m
+Iter 19280: Train loss [92m0.03067337[0m, Learning Rate 6.438e-06, It/sec 0.937, Tokens/sec 890.546, Trained Tokens 18339398, Peak mem 29.770 GB
+Iter 19360: Train loss [92m0.02593617[0m, Learning Rate 6.299e-06, It/sec 0.938, Tokens/sec 892.386, Trained Tokens 18415536, Peak mem 29.770 GB
+Iter 19440: Train loss [92m0.02412095[0m, Learning Rate 6.167e-06, It/sec 0.940, Tokens/sec 894.170, Trained Tokens 18491663, Peak mem 29.770 GB
+Iter 19520: Train loss [92m0.03054087[0m, Learning Rate 6.042e-06, It/sec 0.942, Tokens/sec 895.329, Trained Tokens 18567660, Peak mem 29.770 GB
+Iter 19600: Train loss [92m0.03059678[0m, Learning Rate 5.924e-06, It/sec 0.942, Tokens/sec 895.767, Trained Tokens 18643736, Peak mem 29.770 GB
+Iter 19680: Train loss [92m0.02359415[0m, Learning Rate 5.813e-06, It/sec 0.944, Tokens/sec 898.005, Trained Tokens 18719872, Peak mem 29.770 GB
+Iter 19760: Train loss [92m0.02854243[0m, Learning Rate 5.709e-06, It/sec 0.943, Tokens/sec 898.097, Trained Tokens 18796097, Peak mem 29.770 GB
+Iter 19840: Train loss [92m0.02815098[0m, Learning Rate 5.612e-06, It/sec 0.945, Tokens/sec 897.259, Trained Tokens 18872075, Peak mem 29.770 GB
+Iter 19920: Train loss [92m0.03999793[0m, Learning Rate 5.523e-06, It/sec 0.947, Tokens/sec 900.180, Trained Tokens 18948140, Peak mem 29.770 GB
+[96mIter 20000: Val loss 0.036, Val took 38.470s[0m
+Iter 20000: Train loss [92m0.03384840[0m, Learning Rate 5.440e-06, It/sec 0.945, Tokens/sec 898.350, Trained Tokens 19024189, Peak mem 29.770 GB
+Iter 20080: Train loss [92m0.02930200[0m, Learning Rate 5.364e-06, It/sec 0.945, Tokens/sec 898.264, Trained Tokens 19100194, Peak mem 29.770 GB
+Iter 20160: Train loss [92m0.03447762[0m, Learning Rate 5.296e-06, It/sec 0.942, Tokens/sec 894.921, Trained Tokens 19176196, Peak mem 29.770 GB
+Iter 20240: Train loss [92m0.04210276[0m, Learning Rate 5.234e-06, It/sec 0.939, Tokens/sec 892.762, Trained Tokens 19252289, Peak mem 29.770 GB
+Iter 20320: Train loss [92m0.01741271[0m, Learning Rate 5.180e-06, It/sec 0.939, Tokens/sec 892.171, Trained Tokens 19328279, Peak mem 29.770 GB
+Iter 20400: Train loss [92m0.02894033[0m, Learning Rate 5.133e-06, It/sec 0.939, Tokens/sec 892.646, Trained Tokens 19404302, Peak mem 29.770 GB
+Iter 20480: Train loss [92m0.02325464[0m, Learning Rate 5.093e-06, It/sec 0.938, Tokens/sec 891.946, Trained Tokens 19480402, Peak mem 29.770 GB
+Iter 20560: Train loss [92m0.02313020[0m, Learning Rate 5.060e-06, It/sec 0.939, Tokens/sec 892.988, Trained Tokens 19556507, Peak mem 29.770 GB
+Iter 20640: Train loss [92m0.03299930[0m, Learning Rate 5.034e-06, It/sec 0.940, Tokens/sec 894.303, Trained Tokens 19632594, Peak mem 29.770 GB
+Iter 20720: Train loss [92m0.02751733[0m, Learning Rate 5.016e-06, It/sec 0.939, Tokens/sec 894.600, Trained Tokens 19708773, Peak mem 29.770 GB
+[96mIter 20800: Val loss 0.036, Val took 38.881s[0m
+Iter 20800: Train loss [92m0.03713357[0m, Learning Rate 5.004e-06, It/sec 0.941, Tokens/sec 895.724, Trained Tokens 19784915, Peak mem 29.770 GB
+[94mIter 20800: Saved adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors and /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/0020800_adapters.safetensors.[0m
+[96mIter 20880: Val loss 0.036, Val took 38.874s[0m
+Iter 20880: Train loss [92m0.03375662[0m, Learning Rate 5.000e-06, It/sec 0.941, Tokens/sec 894.466, Trained Tokens 19860975, Peak mem 29.770 GB
+[92mSaved final adapter weights to /Users/aaronschmitt/Coding/DL_Final_Project/runs/r16_lr1e-4/adapters.safetensors.[0m
