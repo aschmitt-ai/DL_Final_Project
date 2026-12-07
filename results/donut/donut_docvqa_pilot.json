@@ -1,0 +1,149 @@
+{
+  "model": "naver-clova-ix/donut-base-finetuned-docvqa",
+  "split": "validation",
+  "n": 100,
+  "candidate_questions": {
+    "patient_name": [
+      "What is the patient's name?",
+      "What is the name of the patient?",
+      "Who is this prescription for?"
+    ],
+    "medication_name": [
+      "What is the name of the medication?",
+      "What is the name of the drug?",
+      "Which medication is this?"
+    ],
+    "strength": [
+      "What is the strength of the medication?",
+      "What is the dosage strength?",
+      "What is the dose?"
+    ],
+    "sig": [
+      "What are the directions for use?",
+      "What are the instructions?",
+      "How should this medication be taken?"
+    ],
+    "quantity": [
+      "What is the quantity?",
+      "What is the QTY?",
+      "How many were dispensed?"
+    ],
+    "refills_remaining": [
+      "How many refills are remaining?",
+      "How many refills are left?",
+      "What is the number of refills?"
+    ]
+  },
+  "accuracy": {
+    "default": {
+      "patient_name": [
+        0.19,
+        0.13,
+        0.04
+      ],
+      "medication_name": [
+        0.02,
+        0.01,
+        0.0
+      ],
+      "strength": [
+        0.0,
+        0.04,
+        0.03
+      ],
+      "sig": [
+        0.04,
+        0.05,
+        0.04
+      ],
+      "quantity": [
+        0.09,
+        0.06,
+        0.1
+      ],
+      "refills_remaining": [
+        0.15,
+        0.22,
+        0.15
+      ]
+    },
+    "896": {
+      "patient_name": [
+        0.0,
+        0.01,
+        0.0
+      ],
+      "medication_name": [
+        0.01,
+        0.0,
+        0.0
+      ],
+      "strength": [
+        0.02,
+        0.1,
+        0.04
+      ],
+      "sig": [
+        0.0,
+        0.02,
+        0.01
+      ],
+      "quantity": [
+        0.06,
+        0.04,
+        0.06
+      ],
+      "refills_remaining": [
+        0.09,
+        0.12,
+        0.07
+      ]
+    },
+    "1280": {
+      "patient_name": [
+        0.04,
+        0.07,
+        0.02
+      ],
+      "medication_name": [
+        0.02,
+        0.0,
+        0.0
+      ],
+      "strength": [
+        0.0,
+        0.03,
+        0.05
+      ],
+      "sig": [
+        0.01,
+        0.03,
+        0.0
+      ],
+      "quantity": [
+        0.05,
+        0.06,
+        0.11
+      ],
+      "refills_remaining": [
+        0.15,
+        0.15,
+        0.13
+      ]
+    }
+  },
+  "mean_of_best_per_field": {
+    "default": 0.10333333333333333,
+    "896": 0.05333333333333334,
+    "1280": 0.07166666666666667
+  },
+  "chosen_image_size": "default",
+  "chosen_questions": {
+    "patient_name": "What is the patient's name?",
+    "medication_name": "What is the name of the medication?",
+    "strength": "What is the dosage strength?",
+    "sig": "What are the instructions?",
+    "quantity": "How many were dispensed?",
+    "refills_remaining": "How many refills are left?"
+  }
+}

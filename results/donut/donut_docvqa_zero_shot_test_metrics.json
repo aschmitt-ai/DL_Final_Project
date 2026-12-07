@@ -1,0 +1,105 @@
+{
+  "run": "donut_docvqa_zero_shot",
+  "split": "test",
+  "n": 1080,
+  "parse_failures": 0,
+  "field_accuracy": 0.10895061728395061,
+  "whole_label_accuracy": 0.0,
+  "abstention_recall": 0.0,
+  "abstention_precision": 0.0,
+  "clinical_error_rate": 0.9469135802469136,
+  "detail": {
+    "schema_valid_rate": 1.0,
+    "field_precision": 0.10895061728395061,
+    "field_recall": 0.11188589540412044,
+    "field_f1": 0.11039874902267396,
+    "edit_similarity": 0.28414903928324237,
+    "visible_field_accuracy": 0.11188589540412044,
+    "occluded_field_accuracy": 0.0,
+    "per_field": {
+      "patient_name": {
+        "accuracy": 0.14722222222222223,
+        "visible_accuracy": 0.14915572232645402,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.369394733885149,
+        "n_visible": 1066,
+        "n_occluded": 14,
+        "n_pred_null": 0,
+        "n_wrong_value": 907,
+        "n_missed_abstention": 14
+      },
+      "medication_name": {
+        "accuracy": 0.040740740740740744,
+        "visible_accuracy": 0.04186489058039962,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.27324052055447623,
+        "n_visible": 1051,
+        "n_occluded": 29,
+        "n_pred_null": 0,
+        "n_wrong_value": 1007,
+        "n_missed_abstention": 29
+      },
+      "strength": {
+        "accuracy": 0.06388888888888888,
+        "visible_accuracy": 0.0659025787965616,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.19117678319683057,
+        "n_visible": 1047,
+        "n_occluded": 33,
+        "n_pred_null": 0,
+        "n_wrong_value": 978,
+        "n_missed_abstention": 33
+      },
+      "sig": {
+        "accuracy": 0.11944444444444445,
+        "visible_accuracy": 0.12146892655367232,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.4225103526533897,
+        "n_visible": 1062,
+        "n_occluded": 18,
+        "n_pred_null": 0,
+        "n_wrong_value": 933,
+        "n_missed_abstention": 18
+      },
+      "quantity": {
+        "accuracy": 0.05462962962962963,
+        "visible_accuracy": 0.05635148042024833,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.17275638772773455,
+        "n_visible": 1047,
+        "n_occluded": 33,
+        "n_pred_null": 0,
+        "n_wrong_value": 988,
+        "n_missed_abstention": 33
+      },
+      "refills_remaining": {
+        "accuracy": 0.22777777777777777,
+        "visible_accuracy": 0.23722275795564127,
+        "occluded_accuracy": 0.0,
+        "edit_similarity": 0.2722139247608645,
+        "n_visible": 1037,
+        "n_occluded": 43,
+        "n_pred_null": 0,
+        "n_wrong_value": 791,
+        "n_missed_abstention": 43
+      }
+    }
+  },
+  "seconds": 1484.146568166092,
+  "images_per_second": 0.7276909323952541,
+  "model": "naver-clova-ix/donut-base-finetuned-docvqa",
+  "questions": {
+    "patient_name": "What is the patient's name?",
+    "medication_name": "What is the name of the medication?",
+    "strength": "What is the dosage strength?",
+    "sig": "What are the instructions?",
+    "quantity": "How many were dispensed?",
+    "refills_remaining": "How many refills are left?"
+  },
+  "image_size": [
+    2560,
+    1920
+  ],
+  "batch_size": 1,
+  "device": "mps"
+}
