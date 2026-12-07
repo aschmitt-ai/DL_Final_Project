@@ -4,16 +4,8 @@ Fine-tuned Donut for the medication-label task (baseline 3 in the proposal), plu
 Donut for reference. Both are scored with the normalization and metrics of `qwen_evaluation.py`.
 Everything ran on one MacBook Pro (M4 Pro, 24 GB) on the Apple GPU.
 
-<!-- REFRESH: remove this status note once every run has finished -->
-**Status, Dec 7.** Finished and scored on both splits: the zero-shot baseline, the two one-epoch
-fine-tunes and the three-epoch run. Still running: the input-resolution and training-set-size
-ablations; their section says so. The model reported as fine-tuned Donut is the three-epoch run,
-the best full-data run on validation. That will not change, because the ablations are not
-candidates for it.
-
 ## Results
 
-<!-- REFRESH: re-check every number in this list against the tables -->
 - **Fine-tuned Donut** gets 89.9% of fields and 59.9% of whole labels right on validation, and
   86.9% and 49.1% on the held-out layout. That is the three-epoch model: 7,830 updates, about
   10 hours on the laptop GPU.
@@ -29,6 +21,9 @@ candidates for it.
 - **The weak fields** are medication name (74.6% on validation) and patient name (82.9%), text
   the model has to spell out, and quantity (91.5%), the smallest text on the label. Sig is right
   98.9% of the time. See [Where it goes wrong](#where-it-goes-wrong).
+- **Resolution matters more than data volume**: dropping the input to 640 px costs 7.7 points of
+  field accuracy on validation, and training on a quarter of the images costs 3.6. See
+  [Ablations](#ablations).
 
 <!-- BEGIN headline -->
 | System | Split | n | Parse failures | Field accuracy | Whole-label accuracy | Abstention recall | Abstention precision | Clinical error rate |
@@ -125,15 +120,18 @@ How to read the table:
 - Greedy decoding, at most 256 new tokens.
 
 <!-- BEGIN training -->
-| Run | Peak LR | Updates | Images seen | Wall time | GPU memory | Val loss at start | Val loss at end | Lowest val loss |
+| Run | Peak LR | Updates | Images processed | Wall time | GPU memory | Train loss at end | Val loss at end | Lowest val loss |
 |---|---|---|---|---|---|---|---|---|
-| Donut fine-tuned, 1 epoch, LR 1e-4 | 1e-4 | 2610 | 20,880 | 3.5 h | 11.8 GB | 9.154 | 0.0763 | 0.0763 (update 2610) |
-| Donut fine-tuned, 1 epoch, LR 3e-5 | 3e-5 | 2610 | 20,880 | 3.4 h | 11.6 GB | 9.154 | 0.0869 | 0.0869 (update 2610) |
-| Donut fine-tuned, 3 epochs | 5e-5 | 5220 | 41,760 | 6.8 h | 11.6 GB | 0.076 | 0.0812 | 0.0763 (update 0) |
+| Donut fine-tuned, 1 epoch, LR 1e-4 | 1e-4 | 2610 | 20,880 | 3.5 h | 11.8 GB | 0.0535 | 0.0763 | 0.0763 (update 2610) |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | 3e-5 | 2610 | 20,880 | 3.4 h | 11.6 GB | 0.0817 | 0.0869 | 0.0869 (update 2610) |
+| Donut fine-tuned, 3 epochs | 5e-5 | 5220 | 41,760 | 6.8 h | 11.6 GB | 0.0089 | 0.0812 | 0.0763 (update 0) |
+| Donut fine-tuned, 1 epoch, 640 px input | 1e-4 | 2610 | 20,880 | 1.7 h | 7.6 GB | 0.0850 | 0.1414 | 0.1412 (update 2600) |
+| Donut fine-tuned, 1 epoch budget, 25% of train | 1e-4 | 2610 | 20,880 | 3.4 h | 11.8 GB | 0.0041 | 0.1395 | 0.1379 (update 2000) |
+| Donut fine-tuned, 1 epoch budget, 10% of train | 1e-4 | 2610 | 20,880 | 3.4 h | 11.8 GB | 0.0006 | 0.2203 | 0.2104 (update 1500) |
 <!-- END training -->
 
-The three-epoch row covers only the two added epochs. It starts from the end of the one-epoch
-run at 1e-4, which is why its validation loss starts at 0.076.
+Train loss at end is the mean over the last 100 updates. The three-epoch row covers only the
+two added epochs; it starts from the end of the one-epoch run at 1e-4.
 
 ### Learning rate
 
@@ -150,7 +148,6 @@ falling by 31%, against 9% at 1e-4, so the gap was closing. For that reason 3e-5
 epoch too, and the better of the two full runs on validation is the one the longer run and the
 ablations build on.
 
-<!-- REFRESH: re-check these numbers against the headline table -->
 Over the full epoch the order held. 1e-4 reached 89.3% field accuracy on validation and 3e-5
 reached 86.7%, with more malformed outputs (20 against 6), so 1e-4 is the reference. On the
 test split the two are level, 85.4% and 85.5%; test was not used for the choice.
@@ -169,13 +166,8 @@ test split the two are level, 85.4% and 85.5%; test was not used for the choice.
 
 ![Loss](../runs/donut/loss_curve.png)
 
-Field accuracy of decoded outputs on 100 validation images, checked every 500 updates:
-
-![Decoded validation accuracy](../runs/donut/val_accuracy_curve.png)
-
 ## Where it goes wrong
 
-<!-- REFRESH: this section describes the three-epoch run; re-check every number against the tables -->
 The breakdowns in this section are for the reported model, the three-epoch run.
 
 **Known text is read better than new text.** Validation and test hold out drug products, yet
@@ -343,13 +335,12 @@ rate (5e-5), with a new warmup and cosine decay.
 - Donut fine-tuned, 3 epochs: training loss 0.0089 (mean of the last 100 updates), validation loss 0.0812.
 <!-- END epochs -->
 
-<!-- REFRESH: re-check these numbers against the table above -->
 - The extra epochs changed validation little: field accuracy 89.3% to 89.9%, whole-label
   accuracy 60.1% to 59.9%. They helped more on the held-out layout: 85.4% to 86.9% and 45.0% to
   49.1%.
 - The training loss fell six-fold while the validation loss did not fall at all. It ended
-  slightly higher than it started. In the loss plot above, the step down in the training loss
-  at update 5,220 is the start of the third pass over the same images.
+  slightly higher than it started. In the loss plot under [Curves](#curves), the step down in
+  the training loss at update 5,220 is the start of the third pass over the same images.
 - On medication names the gain is confined to names that also occur in training: 87.8% to 91.1%
   on validation and 84.8% to 91.1% on test. Names that do not occur in training went from 67.5%
   to 65.0% on validation and from 64.9% to 65.9% on test.
@@ -360,19 +351,54 @@ the start. A single long schedule was not run.
 
 ### Input resolution and training-set size
 
-<!-- REFRESH: write up the two ablations -->
-Three more runs are planned and not finished:
-
-- the one-epoch recipe at 640 px input (running now);
-- the one-epoch recipe on 25% and on 10% of the training images, with the number of updates unchanged.
-
-The table below has only the reference run so far.
+Each run below repeats the one-epoch recipe at 1e-4 with one thing changed. All get the same
+2,610 updates, so a smaller training set is seen more often: four passes over the 25% subset
+and ten over the 10% subset. The subsets are random and nested (the 10% images are among the
+25%).
 
 <!-- BEGIN ablations -->
 | Run | Training images | Input | Updates | Val field acc. | Val whole-label acc. | Val clinical error | Test field acc. | Test whole-label acc. | Test clinical error |
 |---|---|---|---|---|---|---|---|---|---|
 | Donut fine-tuned, 1 epoch, LR 1e-4 | 20,880 | 896 px | 2610 | 89.3% | 60.1% | 13.28% | 85.4% | 45.0% | 16.79% |
+| Donut fine-tuned, 1 epoch, 640 px input | 20,880 | 640 px | 2610 | 81.6% | 36.1% | 20.95% | 76.1% | 24.0% | 27.10% |
+| Donut fine-tuned, 1 epoch budget, 25% of train | 5,220 | 896 px | 2610 | 85.7% | 48.8% | 17.01% | 82.1% | 40.3% | 19.63% |
+| Donut fine-tuned, 1 epoch budget, 10% of train | 2,088 | 896 px | 2610 | 81.3% | 40.3% | 20.78% | 77.5% | 31.2% | 22.93% |
 <!-- END ablations -->
+
+Per-field accuracy for the same runs:
+
+<!-- BEGIN ablation_fields -->
+| System | Split | Patient | Medication | Strength | Sig | Quantity | Refills |
+|---|---|---|---|---|---|---|---|
+| Donut fine-tuned, 1 epoch, LR 1e-4 | validation | 83.3% | 75.1% | 94.8% | 98.9% | 88.9% | 94.8% |
+| Donut fine-tuned, 1 epoch, LR 1e-4 | test | 76.7% | 70.9% | 95.0% | 98.4% | 82.1% | 89.0% |
+| Donut fine-tuned, 1 epoch, 640 px input | validation | 66.0% | 58.5% | 91.6% | 97.7% | 84.9% | 90.9% |
+| Donut fine-tuned, 1 epoch, 640 px input | test | 61.5% | 53.7% | 91.4% | 97.8% | 70.5% | 81.8% |
+| Donut fine-tuned, 1 epoch budget, 25% of train | validation | 77.1% | 65.6% | 93.4% | 97.5% | 87.3% | 93.0% |
+| Donut fine-tuned, 1 epoch budget, 25% of train | test | 72.4% | 63.1% | 93.9% | 97.1% | 80.3% | 85.6% |
+| Donut fine-tuned, 1 epoch budget, 10% of train | validation | 69.3% | 59.9% | 90.6% | 95.8% | 82.1% | 90.1% |
+| Donut fine-tuned, 1 epoch budget, 10% of train | test | 65.5% | 58.4% | 90.2% | 95.3% | 74.4% | 81.4% |
+<!-- END ablation_fields -->
+
+![Validation loss by run](../runs/donut/ablation_val_loss.png)
+
+Field accuracy of decoded outputs on 100 validation images, checked every 500 updates:
+
+![Decoded validation accuracy](../runs/donut/val_accuracy_curve.png)
+
+- **Resolution matters most.** At 640 px, field accuracy falls 7.7 points on validation and 9.3
+  on test, and whole-label accuracy falls by more than 20 points on both. The two name fields
+  lose 15 to 17 points each, while sig loses about one. The fields that have to be spelled out
+  letter by letter need the pixels; fields with few possible values or familiar wording hold up.
+  The 640 px run is twice as fast (1.7 hours against 3.5) and uses 7.6 GB of GPU memory instead
+  of 11.8 GB.
+- **Fewer training images cost less than fewer pixels, up to a point.** A quarter of the images
+  costs 3.6 points of field accuracy on validation and 3.3 on test. A tenth costs 8.0 and 7.8,
+  about the same as dropping to 640 px. Again the name fields lose the most.
+- **The small sets are memorized.** Training loss ends at 0.0041 with 25% of the images and
+  0.0006 with 10%, against 0.0535 with all of them, while validation loss ends at 0.1395 and
+  0.2203 against 0.0763. With 10% of the images the validation loss did not improve after
+  update 1,500.
 
 ## Zero-shot baseline
 
@@ -432,9 +458,9 @@ python donut/analyze.py                       # tables in this file, results/don
 The pretrained checkpoints download from the Hugging Face Hub on first use. Trained weights are
 kept under `runs/donut/<run>/checkpoints/` and are not committed.
 
-Memory: training holds about 13 GB. On the 24 GB Mac the training and evaluation runs were
-started one at a time with `PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.8
-PYTORCH_MPS_LOW_WATERMARK_RATIO=0.6`, which limits a process to 14.2 GB of GPU memory.
+Memory: training holds about 13 GB. On the 24 GB Mac the runs were started one at a time with
+`PYTORCH_MPS_HIGH_WATERMARK_RATIO=0.8 PYTORCH_MPS_LOW_WATERMARK_RATIO=0.6`, which limits a
+process to 14.2 GB of GPU memory. The zero-shot pilot ran before that limit was added.
 
 ## Files
 
@@ -449,5 +475,7 @@ PYTORCH_MPS_LOW_WATERMARK_RATIO=0.6`, which limits a process to 14.2 GB of GPU m
 | `donut/analyze.py` | Builds the tables and plots in this file |
 | `donut/run_experiments.sh` | The exact commands for every run |
 | `donut/test_donut.py` | Tests |
+| `donut/requirements.txt` | The package versions everything ran with |
 | `runs/donut/<run>/` | `train.log`, `metrics.jsonl`, `config.json`, `summary.json` per run |
 | `results/donut/` | Predictions (`*.jsonl`) and metrics (`*_metrics.json`) per run and split |
+| `results/donut/summary.md` | Every generated table in one file |
