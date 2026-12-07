@@ -5,26 +5,29 @@ Donut for reference. Both are scored with the normalization and metrics of `qwen
 Everything ran on one MacBook Pro (M4 Pro, 24 GB) on the Apple GPU.
 
 <!-- REFRESH: remove this status note once every run has finished -->
-**Status, Dec 6.** Finished and scored on both splits: the zero-shot baseline and the two
-one-epoch fine-tunes (learning rates 1e-4 and 3e-5). Still running: a three-epoch run, then the
-input-resolution and training-set-size ablations. The sections that wait on them say so.
-Their rows will be added to the tables, and the model reported as fine-tuned Donut will be
-whichever full-data run does best on validation. For now that is the one-epoch run at 1e-4.
+**Status, Dec 7.** Finished and scored on both splits: the zero-shot baseline, the two one-epoch
+fine-tunes and the three-epoch run. Still running: the input-resolution and training-set-size
+ablations; their section says so. The model reported as fine-tuned Donut is the three-epoch run,
+the best full-data run on validation. That will not change, because the ablations are not
+candidates for it.
 
 ## Results
 
 <!-- REFRESH: re-check every number in this list against the tables -->
-- **Fine-tuned Donut** gets 89.3% of fields and 60.1% of whole labels right on validation, and
-  85.4% and 45.0% on the held-out layout. That is after one epoch: 2,610 updates, 3.5 hours on
-  the laptop GPU.
+- **Fine-tuned Donut** gets 89.9% of fields and 59.9% of whole labels right on validation, and
+  86.9% and 49.1% on the held-out layout. That is the three-epoch model: 7,830 updates, about
+  10 hours on the laptop GPU.
+- **One epoch gets most of the way**: 89.3% and 85.4% field accuracy after 2,610 updates and
+  3.5 hours. Two more epochs cut the training loss six-fold without lowering the validation
+  loss. See [One epoch against three](#one-epoch-against-three).
 - **Zero-shot Donut** is not a usable system for this task: 9.3% and 10.9% field accuracy and no
   label fully right. It never abstains.
 - **Against the targets the proposal sets for the main model**, the fine-tuned model meets three
-  of four on both splits: schema-valid output 99.7% and 99.6% (target above 99%), abstention
-  recall 96.1% and 95.2% (above 95%), abstention precision 94.0% and 87.2% (above 80%). It
-  misses the fourth by a wide margin: clinical error rate 13.3% and 16.8% (target under 1%).
-- **The weak fields** are medication name (75.1% on validation) and patient name (83.3%), text
-  the model has to spell out, and quantity (88.9%), the smallest text on the label. Sig is right
+  of four on both splits: schema-valid output 99.5% and 99.4% (target above 99%), abstention
+  recall 98.0% and 98.2% (above 95%), abstention precision 96.6% and 88.0% (above 80%). It
+  misses the fourth by a wide margin: clinical error rate 12.2% and 14.9% (target under 1%).
+- **The weak fields** are medication name (74.6% on validation) and patient name (82.9%), text
+  the model has to spell out, and quantity (91.5%), the smallest text on the label. Sig is right
   98.9% of the time. See [Where it goes wrong](#where-it-goes-wrong).
 
 <!-- BEGIN headline -->
@@ -36,6 +39,8 @@ whichever full-data run does best on validation. For now that is the one-epoch r
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 1080 | 4 | 85.4% | 45.0% | 95.2% | 87.2% | 16.79% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 2040 | 20 | 86.7% | 55.4% | 91.7% | 94.4% | 15.85% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | test | 1080 | 9 | 85.5% | 49.4% | 90.5% | 80.3% | 16.94% |
+| Donut fine-tuned, 3 epochs | validation | 2040 | 10 | 89.9% | 59.9% | 98.0% | 96.6% | 12.21% |
+| Donut fine-tuned, 3 epochs | test | 1080 | 6 | 86.9% | 49.1% | 98.2% | 88.0% | 14.88% |
 <!-- END headline -->
 
 How to read the table:
@@ -60,6 +65,8 @@ How to read the table:
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 76.7% | 70.9% | 95.0% | 98.4% | 82.1% | 89.0% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 81.9% | 69.4% | 93.9% | 97.3% | 85.7% | 92.2% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | test | 82.3% | 72.6% | 93.8% | 97.7% | 79.7% | 86.9% |
+| Donut fine-tuned, 3 epochs | validation | 82.9% | 74.6% | 95.7% | 98.9% | 91.5% | 95.7% |
+| Donut fine-tuned, 3 epochs | test | 79.0% | 73.2% | 95.6% | 98.7% | 84.4% | 90.4% |
 <!-- END per_field -->
 
 ### Other metrics
@@ -73,6 +80,8 @@ How to read the table:
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 99.6% | 85.4% | 94.3% | 85.2% | 92.4% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 99.0% | 87.0% | 94.8% | 86.7% | 88.6% |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | test | 99.2% | 86.0% | 93.5% | 85.5% | 84.1% |
+| Donut fine-tuned, 3 epochs | validation | 99.5% | 89.9% | 96.7% | 89.7% | 95.8% |
+| Donut fine-tuned, 3 epochs | test | 99.4% | 87.0% | 94.7% | 86.7% | 94.7% |
 <!-- END supplementary -->
 
 - **Schema-valid outputs**: outputs that contain the six fields exactly once.
@@ -120,7 +129,11 @@ How to read the table:
 |---|---|---|---|---|---|---|---|---|
 | Donut fine-tuned, 1 epoch, LR 1e-4 | 1e-4 | 2610 | 20,880 | 3.5 h | 11.8 GB | 9.154 | 0.0763 | 0.0763 (update 2610) |
 | Donut fine-tuned, 1 epoch, LR 3e-5 | 3e-5 | 2610 | 20,880 | 3.4 h | 11.6 GB | 9.154 | 0.0869 | 0.0869 (update 2610) |
+| Donut fine-tuned, 3 epochs | 5e-5 | 5220 | 41,760 | 6.8 h | 11.6 GB | 0.076 | 0.0812 | 0.0763 (update 0) |
 <!-- END training -->
+
+The three-epoch row covers only the two added epochs. It starts from the end of the one-epoch
+run at 1e-4, which is why its validation loss starts at 0.076.
 
 ### Learning rate
 
@@ -162,41 +175,41 @@ Field accuracy of decoded outputs on 100 validation images, checked every 500 up
 
 ## Where it goes wrong
 
-<!-- REFRESH: this section describes the one-epoch run at 1e-4; re-check every number if the reported model changes -->
-The breakdowns in this section are for one model, the fine-tuned one-epoch run at 1e-4.
+<!-- REFRESH: this section describes the three-epoch run; re-check every number against the tables -->
+The breakdowns in this section are for the reported model, the three-epoch run.
 
 **Known text is read better than new text.** Validation and test hold out drug products, yet
 about a third of validation's medication names and a quarter of test's still occur in training
-on another product's label. On validation the model gets those right 87.8% of the time and
-names it has never seen 67.5% (test: 84.8% and 64.9%). Strength shows the same gap. Patient
-names are all new. Sig, the most accurate field, is mostly sentences that occur word for word
-in training.
+on another product's label. The model gets those right 91.1% of the time on both splits, and
+names it has never seen 65.0% on validation and 65.9% on test. Strength shows the same gap.
+Patient names are all new. Sig, the most accurate field, is mostly sentences that occur word
+for word in training.
 
 Accuracy on visible fields, by whether the exact target value also occurs in training:
 
 <!-- BEGIN seen -->
 | Split | Field | Value also occurs in training | Value does not occur in training |
 |---|---|---|---|
-| validation | Patient | none | 82.9% of 1,995 |
-| validation | Medication | 87.8% of 689 | 67.5% of 1,299 |
-| validation | Strength | 96.6% of 1,649 | 85.9% of 340 |
-| validation | Sig | 99.2% of 1,848 | 97.0% of 133 |
-| validation | Quantity | 88.6% of 1,964 | none |
-| validation | Refills | 94.8% of 1,963 | none |
-| test | Patient | none | 76.4% of 1,066 |
-| test | Medication | 84.8% of 282 | 64.9% of 769 |
-| test | Strength | 96.8% of 945 | 80.4% of 102 |
-| test | Sig | 99.0% of 1,002 | 93.3% of 60 |
-| test | Quantity | 81.8% of 1,047 | none |
-| test | Refills | 88.8% of 1,037 | none |
+| validation | Patient | none | 82.6% of 1,995 |
+| validation | Medication | 91.1% of 689 | 65.0% of 1,299 |
+| validation | Strength | 97.4% of 1,649 | 87.6% of 340 |
+| validation | Sig | 99.2% of 1,848 | 97.7% of 133 |
+| validation | Quantity | 91.2% of 1,964 | none |
+| validation | Refills | 95.6% of 1,963 | none |
+| test | Patient | none | 78.9% of 1,066 |
+| test | Medication | 91.1% of 282 | 65.9% of 769 |
+| test | Strength | 97.2% of 945 | 79.4% of 102 |
+| test | Sig | 99.2% of 1,002 | 93.3% of 60 |
+| test | Quantity | 84.0% of 1,047 | none |
+| test | Refills | 90.1% of 1,037 | none |
 
-- Wrong medication names that are the name of a medication in training: 1 of 497 on validation, 2 of 307 on test.
-- Quantity takes 19 distinct values in training. Wrong quantities that are one of those values: 214 of 214 on validation, 188 of 188 on test.
+- Wrong medication names that are the name of a medication in training: 0 of 507 on validation, 2 of 281 on test.
+- Quantity takes 19 distinct values in training. Wrong quantities that are one of those values: 161 of 161 on validation, 161 of 161 on test.
 <!-- END seen -->
 
-**Wrong drug names are misspellings, not other drugs.** On validation 337 of the 497 misread
-names are within two character edits of the target ("PREMPRO" read as "PREDIPRO"), and almost
-none is the name of another medication in the training set.
+**Wrong drug names are misspellings, not other drugs.** On validation 351 of the 507 misread
+names are within two character edits of the target ("PREMPRO" read as "PREDIPRO"), and none is
+the name of another medication in the training set.
 
 **Quantity is guessed more than read.** Quantity and refills are the smallest text on the label.
 Quantity takes only 19 values in the data, and every wrong quantity is another of those values.
@@ -210,23 +223,22 @@ character):
 | Median character size | 19 px | 17 px | 17 px | 23 px | 12 px | 13 px |
 <!-- END text_size -->
 
-**The layout matters more than occlusion.** Field accuracy on validation runs from 95.3% on
-`wide` to 82.0% on `compact`. The held-out `boxed` layout scores 85.4%, inside that range, so
+**The layout matters more than occlusion.** Field accuracy on validation runs from 95.4% on
+`wide` to 82.8% on `compact`. The held-out `boxed` layout scores 86.9%, inside that range, so
 the drop from validation to test is no bigger than the differences among layouts the model was
-trained on. Images with an occluded field score within about three points of the others, in
-either direction.
+trained on. Images with an occluded field score within two points of the others.
 
 By label layout:
 
 <!-- BEGIN templates -->
 | Label template | Split | n | Field accuracy | Whole-label accuracy | Clinical error rate |
 |---|---|---|---|---|---|
-| banner | validation | 386 | 93.5% | 71.5% | 6.91% |
-| classic | validation | 447 | 90.9% | 63.1% | 12.75% |
-| compact | validation | 386 | 82.0% | 39.6% | 23.49% |
-| mono | validation | 403 | 84.3% | 45.7% | 19.11% |
-| wide | validation | 418 | 95.3% | 79.4% | 4.70% |
-| boxed | test | 1080 | 85.4% | 45.0% | 16.79% |
+| banner | validation | 386 | 93.0% | 68.7% | 7.17% |
+| classic | validation | 447 | 91.9% | 65.5% | 10.51% |
+| compact | validation | 386 | 82.8% | 38.1% | 21.33% |
+| mono | validation | 403 | 85.6% | 45.9% | 17.62% |
+| wide | validation | 418 | 95.4% | 79.2% | 5.02% |
+| boxed | test | 1080 | 86.9% | 49.1% | 14.88% |
 <!-- END templates -->
 
 By occlusion:
@@ -234,40 +246,40 @@ By occlusion:
 <!-- BEGIN occlusion -->
 | Split | Images with | n | Field accuracy | Whole-label accuracy |
 |---|---|---|---|---|
-| validation | no field occluded | 1866 | 89.1% | 60.0% |
-| validation | one or more fields occluded | 174 | 91.0% | 61.5% |
-| test | no field occluded | 1004 | 85.6% | 45.4% |
-| test | one or more fields occluded | 76 | 82.5% | 39.5% |
+| validation | no field occluded | 1866 | 89.7% | 59.4% |
+| validation | one or more fields occluded | 174 | 91.4% | 64.4% |
+| test | no field occluded | 1004 | 86.9% | 49.4% |
+| test | one or more fields occluded | 76 | 86.2% | 44.7% |
 <!-- END occlusion -->
 
-**Abstention holds up.** On validation the model abstained on 343 of the 357 occluded fields in
-parseable outputs and wrongly abstained on 22 of 11,847 visible ones. On the unseen layout it
-still caught 157 of 165, with 23 false abstentions.
+**Abstention holds up.** On validation the model abstained on 345 of the 352 occluded fields in
+parseable outputs and wrongly abstained on 12 of 11,828 visible ones. On the unseen layout it
+still caught 161 of 164, with 22 false abstentions.
 
 Abstention, counted per field:
 
 <!-- BEGIN abstention -->
 | Split | Occluded, abstained | Occluded, value given | Occluded, output unparseable | Visible, abstained | Visible, value given | Visible, output unparseable |
 |---|---|---|---|---|---|---|
-| validation | 343 | 14 | 3 | 22 | 11825 | 33 |
-| test | 157 | 8 | 5 | 23 | 6268 | 19 |
+| validation | 345 | 7 | 8 | 12 | 11816 | 52 |
+| test | 161 | 3 | 6 | 22 | 6258 | 30 |
 <!-- END abstention -->
 
-**Clinical errors are far above the proposal's target.** The rate is 13.3% on validation and
-16.8% on test against a target under 1%. On validation, drug names are 61% of those errors and
-quantities 27%.
+**Clinical errors are far above the proposal's target.** The rate is 12.2% on validation and
+14.9% on test against a target under 1%. On validation, drug names are 68% of those errors and
+quantities 22%.
 
 Clinical errors by kind:
 
 <!-- BEGIN errors -->
 | Split | Field | Clinical errors | Only digits differ | Within 2 character edits | Other | Value where the field is occluded |
 |---|---|---|---|---|---|---|
-| validation | Medication | 498 | 0 | 337 | 160 | 1 |
-| validation | Strength | 97 | 65 | 17 | 14 | 1 |
-| validation | Quantity | 218 | 214 | 0 | 0 | 4 |
-| test | Medication | 307 | 0 | 244 | 63 | 0 |
-| test | Strength | 48 | 27 | 14 | 4 | 3 |
-| test | Quantity | 189 | 188 | 0 | 0 | 1 |
+| validation | Medication | 508 | 0 | 351 | 156 | 1 |
+| validation | Strength | 76 | 53 | 11 | 11 | 1 |
+| validation | Quantity | 163 | 161 | 0 | 0 | 2 |
+| test | Medication | 282 | 0 | 217 | 64 | 1 |
+| test | Strength | 39 | 26 | 8 | 5 | 0 |
+| test | Quantity | 161 | 161 | 0 | 0 | 0 |
 <!-- END errors -->
 
 The first three errors of each kind, in file order:
@@ -275,34 +287,33 @@ The first three errors of each kind, in file order:
 <!-- BEGIN error_examples -->
 | Split | Image | Field | Kind | Target | Prediction |
 |---|---|---|---|---|---|
-| validation | `000018.jpg` | Quantity | only digits differ | `50` | `30` |
+| validation | `000018.jpg` | Quantity | only digits differ | `50` | `90` |
+| validation | `000030.jpg` | Strength | only digits differ | `250 MG` | `225 MG` |
 | validation | `000030.jpg` | Quantity | only digits differ | `20` | `21` |
-| validation | `000040.jpg` | Quantity | only digits differ | `60` | `10` |
 | validation | `000003.jpg` | Medication | within 2 character edits | `LARIN 1/20` | `LARIN 1/2D` |
 | validation | `000005.jpg` | Medication | within 2 character edits | `PREMPRO` | `PREDIPRO` |
-| validation | `000011.jpg` | Medication | within 2 character edits | `LAMICTAL XR` | `LAMOTAL XR` |
-| validation | `000030.jpg` | Strength | other | `250 MG` | `2.75 MG` |
-| validation | `000033.jpg` | Medication | other | `LAMOTRIGINE` | `LAMTRICIDINE` |
-| validation | `000038.jpg` | Medication | other | `SAXAGLIPTIN` | `GUANLIPTIN` |
-| validation | `000403.jpg` | Quantity | value where the field is occluded | `null` | `90` |
-| validation | `000406.jpg` | Quantity | value where the field is occluded | `null` | `60` |
+| validation | `000008.jpg` | Medication | within 2 character edits | `APREPITANT` | `APREPTANT` |
+| validation | `000022.jpg` | Medication | other | `CYTOMEL` | `CYCTONIEL` |
+| validation | `000030.jpg` | Medication | other | `AMOXIL` | `RANOL` |
+| validation | `000038.jpg` | Medication | other | `SAXAGLIPTIN` | `SAXALMYD` |
 | validation | `000517.jpg` | Quantity | value where the field is occluded | `null` | `21` |
-| test | `000008.jpg` | Quantity | only digits differ | `12` | `270` |
+| validation | `000881.jpg` | Medication | value where the field is occluded | `null` | `TICARBONATE` |
+| validation | `001072.jpg` | Quantity | value where the field is occluded | `null` | `90` |
+| test | `000008.jpg` | Quantity | only digits differ | `12` | `7` |
 | test | `000009.jpg` | Quantity | only digits differ | `60` | `90` |
-| test | `000023.jpg` | Quantity | only digits differ | `90` | `60` |
+| test | `000016.jpg` | Quantity | only digits differ | `60` | `40` |
+| test | `000004.jpg` | Medication | within 2 character edits | `JAYPIRCA` | `JAYPICA` |
 | test | `000008.jpg` | Medication | within 2 character edits | `GADOBUTROL` | `GADOBITRIOL` |
-| test | `000014.jpg` | Medication | within 2 character edits | `HALOPERIDOL` | `HALOPEZIDIL` |
-| test | `000021.jpg` | Medication | within 2 character edits | `GADOBUTROL` | `GADOBUTRIOL` |
-| test | `000008.jpg` | Strength | other | `39.3068 GM/65 ML` | `3%/86 GM/66 ML` |
-| test | `000023.jpg` | Medication | other | `CATAPRES-TTS-3` | `CATAPRESITS-O` |
-| test | `000033.jpg` | Medication | other | `LIVMARLI` | `LIVMIPRIL` |
-| test | `000428.jpg` | Strength | value where the field is occluded | `null` | `250 MG` |
-| test | `000574.jpg` | Quantity | value where the field is occluded | `null` | `28` |
-| test | `000637.jpg` | Strength | value where the field is occluded | `null` | `200 MG` |
+| test | `000014.jpg` | Medication | within 2 character edits | `HALOPERIDOL` | `HALOPHERIDOL` |
+| test | `000008.jpg` | Strength | other | `39.3068 GM/65 ML` | `3%/468 GM/56 ML` |
+| test | `000023.jpg` | Medication | other | `CATAPRES-TTS-3` | `CATAPRESITTS` |
+| test | `000024.jpg` | Medication | other | `LABETALOL HYDROCHLORIDE` | `LABETAN-62 HYDROCHLORIDE` |
+| test | `001033.jpg` | Medication | value where the field is occluded | `null` | `AMLODIPINE BESYLATE AND OLIVE` |
 <!-- END error_examples -->
 
-**Malformed outputs are rare**: 6 of 2,040 on validation and 4 of 1,080 on test. In all ten a
-field is closed with another field's tag, after which the model repeats the field or skips ahead.
+**Malformed outputs are rare**: 10 of 2,040 on validation and 6 of 1,080 on test. In 15 of the
+16 a field is closed with another field's tag, after which the model repeats the field or skips
+ahead. In the other one a partly read name is followed by the null token inside the same field.
 
 Strengths that need the `<1/>` stand-in token:
 
@@ -315,12 +326,45 @@ Strengths that need the `<1/>` stand-in token:
 
 ## Ablations
 
-<!-- REFRESH: write up the three-epoch run and the two ablations -->
-Four more runs are planned and not finished:
+### One epoch against three
 
-- two further epochs on top of the one-epoch run at 1e-4 (running now);
-- the same recipe at 640 px input;
-- the same recipe on 25% and on 10% of the training images, with the number of updates unchanged.
+The three-epoch model is the one-epoch run at 1e-4 trained for two more epochs at half the peak
+rate (5e-5), with a new warmup and cosine decay.
+
+<!-- BEGIN epochs -->
+| Run | Split | Field accuracy | Whole-label accuracy | Clinical error rate | Medication names that occur in training | Medication names that do not |
+|---|---|---|---|---|---|---|
+| Donut fine-tuned, 1 epoch, LR 1e-4 | validation | 89.3% | 60.1% | 13.28% | 87.8% | 67.5% |
+| Donut fine-tuned, 1 epoch, LR 1e-4 | test | 85.4% | 45.0% | 16.79% | 84.8% | 64.9% |
+| Donut fine-tuned, 3 epochs | validation | 89.9% | 59.9% | 12.21% | 91.1% | 65.0% |
+| Donut fine-tuned, 3 epochs | test | 86.9% | 49.1% | 14.88% | 91.1% | 65.9% |
+
+- Donut fine-tuned, 1 epoch, LR 1e-4: training loss 0.0535 (mean of the last 100 updates), validation loss 0.0763.
+- Donut fine-tuned, 3 epochs: training loss 0.0089 (mean of the last 100 updates), validation loss 0.0812.
+<!-- END epochs -->
+
+<!-- REFRESH: re-check these numbers against the table above -->
+- The extra epochs changed validation little: field accuracy 89.3% to 89.9%, whole-label
+  accuracy 60.1% to 59.9%. They helped more on the held-out layout: 85.4% to 86.9% and 45.0% to
+  49.1%.
+- The training loss fell six-fold while the validation loss did not fall at all. It ended
+  slightly higher than it started. In the loss plot above, the step down in the training loss
+  at update 5,220 is the start of the third pass over the same images.
+- On medication names the gain is confined to names that also occur in training: 87.8% to 91.1%
+  on validation and 84.8% to 91.1% on test. Names that do not occur in training went from 67.5%
+  to 65.0% on validation and from 64.9% to 65.9% on test.
+
+So more passes over the same 20,880 images mostly teach the model those images. One caveat: the
+added epochs restart the learning rate, which is not the same as one three-epoch schedule from
+the start. A single long schedule was not run.
+
+### Input resolution and training-set size
+
+<!-- REFRESH: write up the two ablations -->
+Three more runs are planned and not finished:
+
+- the one-epoch recipe at 640 px input (running now);
+- the one-epoch recipe on 25% and on 10% of the training images, with the number of updates unchanged.
 
 The table below has only the reference run so far.
 

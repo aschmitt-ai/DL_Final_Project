@@ -244,26 +244,43 @@ def error_examples_block(run, per_kind=3):
     return '\n'.join(['| Split | Image | Field | Kind | Target | Prediction |', '|---|---|---|---|---|---|'] + lines)
 
 
+_SEEN = {}
+
+
+def seen_values():
+    """Per field, the normalized target values that occur in the training set."""
+    if not _SEEN:
+        _SEEN.update({f: {normalize_answers(r['targets'][f], f) for r in C.read_split('train')} - {None}
+                      for f in FIELDS})
+    return _SEEN
+
+
+def seen_counts(run, split):
+    """Visible fields counted by (field, whether the target value occurs in training), and the wrong
+    non-null predictions per field. A parse failure counts as wrong on every field."""
+    seen, count, wrong = seen_values(), Counter(), {f: [] for f in FIELDS}
+    for p in predictions(run, split):
+        prediction = parse_output(p['output'])
+        for f in FIELDS:
+            gold = normalize_answers(p['answer'][f], f)
+            if gold is None:
+                continue
+            pred = None if prediction is None else normalize_answers(prediction.get(f), f)
+            count[f, gold in seen[f], 'n'] += 1
+            count[f, gold in seen[f], 'correct'] += pred == gold
+            if pred is not None and pred != gold:
+                wrong[f].append(pred)
+    return count, wrong
+
+
 def seen_block(run):
     """Accuracy on visible fields, by whether the exact target value also occurs in the training set."""
-    seen = {f: {normalize_answers(r['targets'][f], f) for r in C.read_split('train')} - {None} for f in FIELDS}
+    seen = seen_values()
     rows, notes = [], {'medication_name': [], 'quantity': []}
     for split in SPLITS:
-        preds = predictions(run, split)
-        if preds is None:
+        if predictions(run, split) is None:
             continue
-        count, wrong = Counter(), {f: [] for f in notes}
-        for p in preds:
-            prediction = parse_output(p['output'])
-            for f in FIELDS:
-                gold = normalize_answers(p['answer'][f], f)
-                if gold is None:
-                    continue
-                pred = None if prediction is None else normalize_answers(prediction.get(f), f)
-                count[f, gold in seen[f], 'n'] += 1
-                count[f, gold in seen[f], 'correct'] += pred == gold
-                if f in wrong and pred is not None and pred != gold:
-                    wrong[f].append(pred)
+        count, wrong = seen_counts(run, split)
         for f in FIELDS:
             rows.append([split, SHORT[f]] + [f"{pct(count[f, known, 'correct'] / count[f, known, 'n'])} of {count[f, known, 'n']:,}"
                                              if count[f, known, 'n'] else 'none' for known in (True, False)])
@@ -276,6 +293,25 @@ def seen_block(run):
               f"{', '.join(notes['medication_name'])}."
             + f"\n- Quantity takes {len(seen['quantity'])} distinct values in training. Wrong quantities that are "
               f"one of those values: {', '.join(notes['quantity'])}.")
+
+
+def epochs_block():
+    """The reference one-epoch run against the run that trains it for two more epochs."""
+    if not (finished(EXTENDED) and metrics(EXTENDED, 'test')):
+        return NOT_RUN
+    rows, losses = [], []
+    for run in [reference_run(), EXTENDED]:
+        for split in SPLITS:
+            m, (count, _) = metrics(run, split), seen_counts(run, split)
+            names = [pct(count['medication_name', known, 'correct'] / count['medication_name', known, 'n'])
+                     for known in (True, False)]
+            rows.append([label(run), split, pct(m['field_accuracy']), pct(m['whole_label_accuracy']),
+                         pct(m['clinical_error_rate'], 2)] + names)
+        losses.append(f"{label(run)}: training loss {statistics.mean(curve(run, 'train_loss')[1][-10:]):.4f} "
+                      f"(mean of the last 100 updates), validation loss {curve(run, 'val_loss')[1][-1]:.4f}.")
+    return (table(['Run', 'Split', 'Field accuracy', 'Whole-label accuracy', 'Clinical error rate',
+                   'Medication names that occur in training', 'Medication names that do not'], rows)
+            + '\n\n- ' + '\n- '.join(losses))
 
 
 def text_size_block():
@@ -436,6 +472,7 @@ def main():
         'fallback': fallback_block(reported),
         'lr_probe': probe_block(),
         'training': training_block(),
+        'epochs': epochs_block(),
         'ablations': ablation_block(),
         'pilot': pilot_block(),
     }
