@@ -5,11 +5,11 @@ Donut for reference. Both are scored with the normalization and metrics of `qwen
 Everything ran on one MacBook Pro (M4 Pro, 24 GB) on the Apple GPU.
 
 <!-- REFRESH: remove this status note once every run has finished -->
-**Status, Dec 6.** Finished and scored on both splits: the zero-shot baseline and the one-epoch
-fine-tune at learning rate 1e-4. Still running: a one-epoch run at 3e-5, a three-epoch run, and
-the input-resolution and training-set-size ablations. The sections that wait on them say so.
+**Status, Dec 6.** Finished and scored on both splits: the zero-shot baseline and the two
+one-epoch fine-tunes (learning rates 1e-4 and 3e-5). Still running: a three-epoch run, then the
+input-resolution and training-set-size ablations. The sections that wait on them say so.
 Their rows will be added to the tables, and the model reported as fine-tuned Donut will be
-whichever full-data run does best on validation.
+whichever full-data run does best on validation. For now that is the one-epoch run at 1e-4.
 
 ## Results
 
@@ -34,6 +34,8 @@ whichever full-data run does best on validation.
 | Donut DocVQA, zero-shot | test | 1080 | 0 | 10.9% | 0.0% | 0.0% | 0.0% | 94.69% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | validation | 2040 | 6 | 89.3% | 60.1% | 96.1% | 94.0% | 13.28% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 1080 | 4 | 85.4% | 45.0% | 95.2% | 87.2% | 16.79% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 2040 | 20 | 86.7% | 55.4% | 91.7% | 94.4% | 15.85% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | test | 1080 | 9 | 85.5% | 49.4% | 90.5% | 80.3% | 16.94% |
 <!-- END headline -->
 
 How to read the table:
@@ -56,6 +58,8 @@ How to read the table:
 | Donut DocVQA, zero-shot | test | 14.7% | 4.1% | 6.4% | 11.9% | 5.5% | 22.8% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | validation | 83.3% | 75.1% | 94.8% | 98.9% | 88.9% | 94.8% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 76.7% | 70.9% | 95.0% | 98.4% | 82.1% | 89.0% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 81.9% | 69.4% | 93.9% | 97.3% | 85.7% | 92.2% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | test | 82.3% | 72.6% | 93.8% | 97.7% | 79.7% | 86.9% |
 <!-- END per_field -->
 
 ### Other metrics
@@ -67,6 +71,8 @@ How to read the table:
 | Donut DocVQA, zero-shot | test | 100.0% | 11.0% | 28.4% | 11.2% | 0.0% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | validation | 99.7% | 89.3% | 96.2% | 89.1% | 95.3% |
 | Donut fine-tuned, 1 epoch, LR 1e-4 | test | 99.6% | 85.4% | 94.3% | 85.2% | 92.4% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | validation | 99.0% | 87.0% | 94.8% | 86.7% | 88.6% |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | test | 99.2% | 86.0% | 93.5% | 85.5% | 84.1% |
 <!-- END supplementary -->
 
 - **Schema-valid outputs**: outputs that contain the six fields exactly once.
@@ -113,6 +119,7 @@ How to read the table:
 | Run | Peak LR | Updates | Images seen | Wall time | GPU memory | Val loss at start | Val loss at end | Lowest val loss |
 |---|---|---|---|---|---|---|---|---|
 | Donut fine-tuned, 1 epoch, LR 1e-4 | 1e-4 | 2610 | 20,880 | 3.5 h | 11.8 GB | 9.154 | 0.0763 | 0.0763 (update 2610) |
+| Donut fine-tuned, 1 epoch, LR 3e-5 | 3e-5 | 2610 | 20,880 | 3.4 h | 11.6 GB | 9.154 | 0.0869 | 0.0869 (update 2610) |
 <!-- END training -->
 
 ### Learning rate
@@ -126,12 +133,14 @@ run whose loss is not finite or has not halved.
 of its 100 decoded outputs could be parsed yet.
 
 A probe this short favours high rates. Over its last 50 updates the loss at 3e-5 was still
-falling by 31%, against 9% at 1e-4, so the gap was closing. For that reason 3e-5 gets a full
+falling by 31%, against 9% at 1e-4, so the gap was closing. For that reason 3e-5 got a full
 epoch too, and the better of the two full runs on validation is the one the longer run and the
 ablations build on.
 
-<!-- REFRESH: say which of the two full runs was better -->
-_The full run at 3e-5 has not finished yet._
+<!-- REFRESH: re-check these numbers against the headline table -->
+Over the full epoch the order held. 1e-4 reached 89.3% field accuracy on validation and 3e-5
+reached 86.7%, with more malformed outputs (20 against 6), so 1e-4 is the reference. On the
+test split the two are level, 85.4% and 85.5%; test was not used for the choice.
 
 <!-- BEGIN lr_probe -->
 | Peak learning rate | Val loss @0 | Val loss @50 | Val loss @100 | Val loss @150 | Val loss @200 | Val loss @250 | Val loss @300 | Decoded field accuracy @300 |  |
@@ -309,7 +318,7 @@ Strengths that need the `<1/>` stand-in token:
 <!-- REFRESH: write up the three-epoch run and the two ablations -->
 Four more runs are planned and not finished:
 
-- two further epochs on top of the better one-epoch run;
+- two further epochs on top of the one-epoch run at 1e-4 (running now);
 - the same recipe at 640 px input;
 - the same recipe on 25% and on 10% of the training images, with the number of updates unchanged.
 

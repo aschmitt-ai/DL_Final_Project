@@ -1,0 +1,92 @@
+{
+  "run": "donut_full_896_runner_up",
+  "split": "test",
+  "n": 1080,
+  "parse_failures": 9,
+  "field_accuracy": 0.8549382716049383,
+  "whole_label_accuracy": 0.49444444444444446,
+  "abstention_recall": 0.9050632911392406,
+  "abstention_precision": 0.8033707865168539,
+  "clinical_error_rate": 0.16944444444444445,
+  "detail": {
+    "schema_valid_rate": 0.9916666666666667,
+    "field_precision": 0.8637964148527529,
+    "field_recall": 0.8553090332805071,
+    "field_f1": 0.8595317725752507,
+    "edit_similarity": 0.9348045763393563,
+    "visible_field_accuracy": 0.8553090332805071,
+    "occluded_field_accuracy": 0.8411764705882353,
+    "per_field": {
+      "patient_name": {
+        "accuracy": 0.8231481481481482,
+        "visible_accuracy": 0.8208255159474672,
+        "occluded_accuracy": 1.0,
+        "edit_similarity": 0.943831772159219,
+        "n_visible": 1066,
+        "n_occluded": 14,
+        "n_pred_null": 20,
+        "n_wrong_value": 176,
+        "n_missed_abstention": 0
+      },
+      "medication_name": {
+        "accuracy": 0.725925925925926,
+        "visible_accuracy": 0.7231208372978116,
+        "occluded_accuracy": 0.8275862068965517,
+        "edit_similarity": 0.9445091257853739,
+        "n_visible": 1051,
+        "n_occluded": 29,
+        "n_pred_null": 26,
+        "n_wrong_value": 284,
+        "n_missed_abstention": 1
+      },
+      "strength": {
+        "accuracy": 0.937962962962963,
+        "visible_accuracy": 0.9426934097421203,
+        "occluded_accuracy": 0.7878787878787878,
+        "edit_similarity": 0.9815496064354146,
+        "n_visible": 1047,
+        "n_occluded": 33,
+        "n_pred_null": 30,
+        "n_wrong_value": 50,
+        "n_missed_abstention": 4
+      },
+      "sig": {
+        "accuracy": 0.9768518518518519,
+        "visible_accuracy": 0.9830508474576272,
+        "occluded_accuracy": 0.6111111111111112,
+        "edit_similarity": 0.9933747756823321,
+        "n_visible": 1062,
+        "n_occluded": 18,
+        "n_pred_null": 11,
+        "n_wrong_value": 12,
+        "n_missed_abstention": 4
+      },
+      "quantity": {
+        "accuracy": 0.7972222222222223,
+        "visible_accuracy": 0.792741165234002,
+        "occluded_accuracy": 0.9393939393939394,
+        "edit_similarity": 0.8712193568927096,
+        "n_visible": 1047,
+        "n_occluded": 33,
+        "n_pred_null": 31,
+        "n_wrong_value": 209,
+        "n_missed_abstention": 1
+      },
+      "refills_remaining": {
+        "accuracy": 0.8685185185185185,
+        "visible_accuracy": 0.8688524590163934,
+        "occluded_accuracy": 0.8604651162790697,
+        "edit_similarity": 0.8727097396335584,
+        "n_visible": 1037,
+        "n_occluded": 43,
+        "n_pred_null": 60,
+        "n_wrong_value": 105,
+        "n_missed_abstention": 5
+      }
+    }
+  },
+  "seconds": 273.96114666666836,
+  "images_per_second": 3.942164840308718,
+  "image_size": 896,
+  "device": "mps"
+}
