@@ -1,0 +1,298 @@
+Starting training..., iterations: 20880
+Iter 0: Val loss 9.1541, Val took 38.042s
+Iter 0: Val decoded field accuracy 0.0000, whole-label accuracy 0.0000, parse failures 100/100, took 27.180s
+Iter 80: Train loss 7.95326514, Learning Rate 1.158e-05, It/sec 1.844, Peak mem 9.559 GB
+Iter 160: Train loss 6.06926750, Learning Rate 1.888e-05, It/sec 1.874, Peak mem 9.575 GB
+Iter 240: Train loss 4.93841739, Learning Rate 2.619e-05, It/sec 1.867, Peak mem 9.575 GB
+Iter 320: Train loss 4.36740240, Learning Rate 3.350e-05, It/sec 1.863, Peak mem 9.575 GB
+Iter 400: Train loss 3.88474090, Learning Rate 4.081e-05, It/sec 1.863, Peak mem 9.591 GB
+Iter 480: Train loss 3.78200729, Learning Rate 4.812e-05, It/sec 1.885, Peak mem 9.591 GB
+Iter 560: Train loss 3.24702845, Learning Rate 5.542e-05, It/sec 1.881, Peak mem 9.591 GB
+Iter 640: Train loss 3.15892178, Learning Rate 6.273e-05, It/sec 1.880, Peak mem 9.591 GB
+Iter 720: Train loss 2.37787141, Learning Rate 7.004e-05, It/sec 1.874, Peak mem 9.591 GB
+Iter 800: Train loss 1.40913291, Learning Rate 7.735e-05, It/sec 1.875, Peak mem 9.591 GB
+Iter 800: Val loss 1.1075, Val took 39.834s
+Iter 880: Train loss 1.02060600, Learning Rate 8.465e-05, It/sec 1.862, Peak mem 9.591 GB
+Iter 960: Train loss 0.98019733, Learning Rate 9.196e-05, It/sec 1.888, Peak mem 9.591 GB
+Iter 1040: Train loss 0.82279443, Learning Rate 9.927e-05, It/sec 1.884, Peak mem 9.595 GB
+Iter 1120: Train loss 0.79321659, Learning Rate 1.000e-04, It/sec 1.877, Peak mem 9.595 GB
+Iter 1200: Train loss 0.45279412, Learning Rate 9.999e-05, It/sec 1.886, Peak mem 9.599 GB
+Iter 1280: Train loss 0.46291219, Learning Rate 9.997e-05, It/sec 1.876, Peak mem 9.599 GB
+Iter 1360: Train loss 0.38837765, Learning Rate 9.994e-05, It/sec 1.856, Peak mem 9.599 GB
+Iter 1440: Train loss 0.41397512, Learning Rate 9.991e-05, It/sec 1.859, Peak mem 9.599 GB
+Iter 1520: Train loss 0.36075852, Learning Rate 9.987e-05, It/sec 0.270, Peak mem 9.599 GB
+Iter 1600: Train loss 0.31010375, Learning Rate 9.982e-05, It/sec 1.816, Peak mem 9.599 GB
+Iter 1600: Val loss 0.4001, Val took 59.726s
+Iter 1680: Train loss 0.34674780, Learning Rate 9.976e-05, It/sec 1.713, Peak mem 9.599 GB
+Iter 1760: Train loss 0.30988442, Learning Rate 9.970e-05, It/sec 1.656, Peak mem 10.583 GB
+Iter 1840: Train loss 0.31524195, Learning Rate 9.963e-05, It/sec 1.910, Peak mem 10.583 GB
+Iter 1920: Train loss 0.35265537, Learning Rate 9.955e-05, It/sec 1.913, Peak mem 10.583 GB
+Iter 2000: Train loss 0.31795192, Learning Rate 9.946e-05, It/sec 1.914, Peak mem 10.583 GB
+Iter 2080: Train loss 0.31858394, Learning Rate 9.937e-05, It/sec 1.915, Peak mem 10.583 GB
+Iter 2160: Train loss 0.25042638, Learning Rate 9.927e-05, It/sec 1.916, Peak mem 10.583 GB
+Iter 2240: Train loss 0.28647038, Learning Rate 9.916e-05, It/sec 1.916, Peak mem 10.583 GB
+Iter 2320: Train loss 0.28681461, Learning Rate 9.904e-05, It/sec 1.915, Peak mem 10.583 GB
+Iter 2400: Train loss 0.28091452, Learning Rate 9.892e-05, It/sec 1.918, Peak mem 10.591 GB
+Iter 2400: Val loss 0.2891, Val took 38.390s
+Iter 2480: Train loss 0.25241168, Learning Rate 9.878e-05, It/sec 1.907, Peak mem 10.591 GB
+Iter 2560: Train loss 0.21686116, Learning Rate 9.865e-05, It/sec 1.918, Peak mem 10.591 GB
+Iter 2640: Train loss 0.24954894, Learning Rate 9.850e-05, It/sec 1.916, Peak mem 10.591 GB
+Iter 2720: Train loss 0.24923671, Learning Rate 9.834e-05, It/sec 1.911, Peak mem 10.591 GB
+Iter 2800: Train loss 0.21570103, Learning Rate 9.818e-05, It/sec 1.920, Peak mem 10.591 GB
+Iter 2880: Train loss 0.20932494, Learning Rate 9.802e-05, It/sec 1.922, Peak mem 10.591 GB
+Iter 2960: Train loss 0.22196987, Learning Rate 9.784e-05, It/sec 1.921, Peak mem 10.591 GB
+Iter 3040: Train loss 0.19583274, Learning Rate 9.766e-05, It/sec 1.923, Peak mem 10.591 GB
+Iter 3120: Train loss 0.23959436, Learning Rate 9.747e-05, It/sec 1.925, Peak mem 10.591 GB
+Iter 3200: Train loss 0.20551924, Learning Rate 9.727e-05, It/sec 1.921, Peak mem 10.591 GB
+Iter 3200: Val loss 0.2567, Val took 38.455s
+Iter 3280: Train loss 0.25572168, Learning Rate 9.706e-05, It/sec 1.903, Peak mem 10.598 GB
+Iter 3360: Train loss 0.16344683, Learning Rate 9.685e-05, It/sec 1.920, Peak mem 10.599 GB
+Iter 3440: Train loss 0.26905170, Learning Rate 9.663e-05, It/sec 1.923, Peak mem 10.599 GB
+Iter 3520: Train loss 0.24068712, Learning Rate 9.641e-05, It/sec 1.923, Peak mem 10.607 GB
+Iter 3600: Train loss 0.19047066, Learning Rate 9.617e-05, It/sec 1.922, Peak mem 10.607 GB
+Iter 3680: Train loss 0.18453694, Learning Rate 9.593e-05, It/sec 1.924, Peak mem 10.607 GB
+Iter 3760: Train loss 0.20126651, Learning Rate 9.569e-05, It/sec 1.922, Peak mem 10.607 GB
+Iter 3840: Train loss 0.20151362, Learning Rate 9.543e-05, It/sec 1.921, Peak mem 10.607 GB
+Iter 3920: Train loss 0.14765854, Learning Rate 9.517e-05, It/sec 1.922, Peak mem 10.607 GB
+Iter 4000: Train loss 0.17180995, Learning Rate 9.490e-05, It/sec 1.918, Peak mem 10.607 GB
+Iter 4000: Val loss 0.2370, Val took 38.471s
+Iter 4000: Val decoded field accuracy 0.7067, whole-label accuracy 0.2600, parse failures 5/100, took 26.038s
+Iter 4080: Train loss 0.14537105, Learning Rate 9.463e-05, It/sec 1.904, Peak mem 10.607 GB
+Iter 4160: Train loss 0.15700244, Learning Rate 9.435e-05, It/sec 1.923, Peak mem 10.607 GB
+Iter 4240: Train loss 0.18133807, Learning Rate 9.406e-05, It/sec 1.922, Peak mem 10.607 GB
+Iter 4320: Train loss 0.22750818, Learning Rate 9.377e-05, It/sec 1.922, Peak mem 10.607 GB
+Iter 4400: Train loss 0.13654841, Learning Rate 9.346e-05, It/sec 1.923, Peak mem 10.607 GB
+Iter 4480: Train loss 0.18240304, Learning Rate 9.316e-05, It/sec 1.923, Peak mem 10.607 GB
+Iter 4560: Train loss 0.20433138, Learning Rate 9.284e-05, It/sec 1.924, Peak mem 10.607 GB
+Iter 4640: Train loss 0.19612523, Learning Rate 9.252e-05, It/sec 1.923, Peak mem 10.607 GB
+Iter 4720: Train loss 0.16337531, Learning Rate 9.219e-05, It/sec 1.924, Peak mem 10.607 GB
+Iter 4800: Train loss 0.19750250, Learning Rate 9.186e-05, It/sec 1.924, Peak mem 10.607 GB
+Iter 4800: Val loss 0.2073, Val took 38.494s
+Iter 4880: Train loss 0.16579920, Learning Rate 9.152e-05, It/sec 1.905, Peak mem 10.607 GB
+Iter 4960: Train loss 0.15035998, Learning Rate 9.117e-05, It/sec 1.920, Peak mem 10.607 GB
+Iter 5040: Train loss 0.14270286, Learning Rate 9.082e-05, It/sec 1.920, Peak mem 10.607 GB
+Iter 5120: Train loss 0.12296435, Learning Rate 9.046e-05, It/sec 1.921, Peak mem 10.607 GB
+Iter 5200: Train loss 0.16713471, Learning Rate 9.010e-05, It/sec 1.911, Peak mem 10.607 GB
+Iter 5280: Train loss 0.16503859, Learning Rate 8.973e-05, It/sec 1.919, Peak mem 10.607 GB
+Iter 5360: Train loss 0.14758266, Learning Rate 8.935e-05, It/sec 1.921, Peak mem 10.607 GB
+Iter 5440: Train loss 0.14204474, Learning Rate 8.897e-05, It/sec 1.917, Peak mem 10.607 GB
+Iter 5520: Train loss 0.17989779, Learning Rate 8.858e-05, It/sec 1.921, Peak mem 10.607 GB
+Iter 5600: Train loss 0.15581389, Learning Rate 8.819e-05, It/sec 1.919, Peak mem 10.607 GB
+Iter 5600: Val loss 0.1889, Val took 38.668s
+Iter 5680: Train loss 0.11311199, Learning Rate 8.779e-05, It/sec 1.908, Peak mem 10.607 GB
+Iter 5760: Train loss 0.15862154, Learning Rate 8.738e-05, It/sec 1.912, Peak mem 10.607 GB
+Iter 5840: Train loss 0.14615265, Learning Rate 8.697e-05, It/sec 1.915, Peak mem 10.607 GB
+Iter 5920: Train loss 0.12363149, Learning Rate 8.655e-05, It/sec 1.919, Peak mem 10.607 GB
+Iter 6000: Train loss 0.19880421, Learning Rate 8.613e-05, It/sec 1.916, Peak mem 10.607 GB
+Iter 6080: Train loss 0.12066869, Learning Rate 8.570e-05, It/sec 1.918, Peak mem 10.607 GB
+Iter 6160: Train loss 0.15960296, Learning Rate 8.527e-05, It/sec 1.921, Peak mem 10.607 GB
+Iter 6240: Train loss 0.13586881, Learning Rate 8.483e-05, It/sec 1.912, Peak mem 10.607 GB
+Iter 6320: Train loss 0.14887549, Learning Rate 8.439e-05, It/sec 1.917, Peak mem 10.607 GB
+Iter 6400: Train loss 0.14502356, Learning Rate 8.394e-05, It/sec 1.920, Peak mem 10.607 GB
+Iter 6400: Val loss 0.1809, Val took 39.091s
+Iter 6480: Train loss 0.16135966, Learning Rate 8.349e-05, It/sec 1.790, Peak mem 10.607 GB
+Iter 6560: Train loss 0.10515049, Learning Rate 8.303e-05, It/sec 1.799, Peak mem 10.607 GB
+Iter 6640: Train loss 0.13114364, Learning Rate 8.256e-05, It/sec 1.735, Peak mem 10.607 GB
+Iter 6720: Train loss 0.11975761, Learning Rate 8.210e-05, It/sec 1.728, Peak mem 10.607 GB
+Iter 6800: Train loss 0.13302827, Learning Rate 8.162e-05, It/sec 1.725, Peak mem 10.607 GB
+Iter 6880: Train loss 0.13827305, Learning Rate 8.114e-05, It/sec 1.730, Peak mem 10.607 GB
+Iter 6960: Train loss 0.09273649, Learning Rate 8.066e-05, It/sec 1.738, Peak mem 10.607 GB
+Iter 7040: Train loss 0.10783560, Learning Rate 8.018e-05, It/sec 1.734, Peak mem 10.607 GB
+Iter 7120: Train loss 0.12666652, Learning Rate 7.968e-05, It/sec 1.746, Peak mem 10.607 GB
+Iter 7200: Train loss 0.10223248, Learning Rate 7.919e-05, It/sec 1.741, Peak mem 10.607 GB
+Iter 7200: Val loss 0.1699, Val took 41.342s
+Iter 7280: Train loss 0.14027329, Learning Rate 7.869e-05, It/sec 1.719, Peak mem 10.607 GB
+Iter 7360: Train loss 0.15804404, Learning Rate 7.819e-05, It/sec 1.760, Peak mem 10.607 GB
+Iter 7440: Train loss 0.11206950, Learning Rate 7.768e-05, It/sec 1.751, Peak mem 10.607 GB
+Iter 7520: Train loss 0.09563312, Learning Rate 7.716e-05, It/sec 1.766, Peak mem 10.607 GB
+Iter 7600: Train loss 0.10905972, Learning Rate 7.665e-05, It/sec 1.904, Peak mem 10.607 GB
+Iter 7680: Train loss 0.12766534, Learning Rate 7.613e-05, It/sec 1.909, Peak mem 10.607 GB
+Iter 7760: Train loss 0.14605008, Learning Rate 7.560e-05, It/sec 1.918, Peak mem 10.607 GB
+Iter 7840: Train loss 0.09609999, Learning Rate 7.508e-05, It/sec 1.911, Peak mem 10.607 GB
+Iter 7920: Train loss 0.12249827, Learning Rate 7.455e-05, It/sec 1.906, Peak mem 10.607 GB
+Iter 8000: Train loss 0.11846095, Learning Rate 7.401e-05, It/sec 1.907, Peak mem 10.607 GB
+Iter 8000: Val loss 0.1538, Val took 38.532s
+Iter 8000: Val decoded field accuracy 0.7550, whole-label accuracy 0.2700, parse failures 1/100, took 26.369s
+Iter 8080: Train loss 0.12844351, Learning Rate 7.347e-05, It/sec 1.846, Peak mem 10.607 GB
+Iter 8160: Train loss 0.14657014, Learning Rate 7.293e-05, It/sec 1.887, Peak mem 10.607 GB
+Iter 8240: Train loss 0.10402386, Learning Rate 7.239e-05, It/sec 1.882, Peak mem 10.607 GB
+Iter 8320: Train loss 0.10082502, Learning Rate 7.184e-05, It/sec 1.878, Peak mem 10.607 GB
+Iter 8400: Train loss 0.12739015, Learning Rate 7.129e-05, It/sec 1.887, Peak mem 10.607 GB
+Iter 8480: Train loss 0.12958033, Learning Rate 7.073e-05, It/sec 1.875, Peak mem 10.607 GB
+Iter 8560: Train loss 0.11044365, Learning Rate 7.018e-05, It/sec 1.876, Peak mem 10.607 GB
+Iter 8640: Train loss 0.09918806, Learning Rate 6.962e-05, It/sec 1.866, Peak mem 10.607 GB
+Iter 8720: Train loss 0.08307176, Learning Rate 6.905e-05, It/sec 1.874, Peak mem 10.607 GB
+Iter 8800: Train loss 0.11137653, Learning Rate 6.849e-05, It/sec 1.847, Peak mem 10.607 GB
+Iter 8800: Val loss 0.1457, Val took 40.292s
+Iter 8880: Train loss 0.11757862, Learning Rate 6.792e-05, It/sec 1.889, Peak mem 10.607 GB
+Iter 8960: Train loss 0.05835506, Learning Rate 6.735e-05, It/sec 1.897, Peak mem 10.607 GB
+Iter 9040: Train loss 0.11234334, Learning Rate 6.678e-05, It/sec 1.891, Peak mem 10.607 GB
+Iter 9120: Train loss 0.09351390, Learning Rate 6.620e-05, It/sec 1.904, Peak mem 10.607 GB
+Iter 9200: Train loss 0.13845789, Learning Rate 6.562e-05, It/sec 1.896, Peak mem 10.607 GB
+Iter 9280: Train loss 0.08601879, Learning Rate 6.505e-05, It/sec 1.894, Peak mem 10.607 GB
+Iter 9360: Train loss 0.10898420, Learning Rate 6.446e-05, It/sec 1.893, Peak mem 10.607 GB
+Iter 9440: Train loss 0.09177491, Learning Rate 6.388e-05, It/sec 1.901, Peak mem 10.607 GB
+Iter 9520: Train loss 0.11143744, Learning Rate 6.330e-05, It/sec 1.907, Peak mem 10.607 GB
+Iter 9600: Train loss 0.06804233, Learning Rate 6.271e-05, It/sec 1.898, Peak mem 10.607 GB
+Iter 9600: Val loss 0.1411, Val took 39.406s
+Iter 9680: Train loss 0.10933705, Learning Rate 6.212e-05, It/sec 1.888, Peak mem 10.607 GB
+Iter 9760: Train loss 0.12249630, Learning Rate 6.153e-05, It/sec 1.910, Peak mem 10.607 GB
+Iter 9840: Train loss 0.10971684, Learning Rate 6.094e-05, It/sec 1.909, Peak mem 10.607 GB
+Iter 9920: Train loss 0.13412073, Learning Rate 6.035e-05, It/sec 1.896, Peak mem 10.607 GB
+Iter 10000: Train loss 0.12807590, Learning Rate 5.975e-05, It/sec 1.880, Peak mem 10.607 GB
+Iter 10080: Train loss 0.12294179, Learning Rate 5.916e-05, It/sec 1.888, Peak mem 10.607 GB
+Iter 10160: Train loss 0.07574781, Learning Rate 5.856e-05, It/sec 1.885, Peak mem 10.607 GB
+Iter 10240: Train loss 0.10714352, Learning Rate 5.796e-05, It/sec 1.888, Peak mem 10.607 GB
+Iter 10320: Train loss 0.10115581, Learning Rate 5.737e-05, It/sec 1.881, Peak mem 10.607 GB
+Iter 10400: Train loss 0.05318716, Learning Rate 5.677e-05, It/sec 1.893, Peak mem 10.607 GB
+Iter 10400: Val loss 0.1300, Val took 39.371s
+Iter 10480: Train loss 0.12999866, Learning Rate 5.617e-05, It/sec 1.891, Peak mem 10.607 GB
+Iter 10560: Train loss 0.07084088, Learning Rate 5.557e-05, It/sec 1.881, Peak mem 10.607 GB
+Iter 10640: Train loss 0.08009771, Learning Rate 5.497e-05, It/sec 1.853, Peak mem 11.614 GB
+Iter 10720: Train loss 0.07613516, Learning Rate 5.436e-05, It/sec 1.813, Peak mem 11.614 GB
+Iter 10800: Train loss 0.09828262, Learning Rate 5.376e-05, It/sec 1.810, Peak mem 11.614 GB
+Iter 10880: Train loss 0.07424940, Learning Rate 5.316e-05, It/sec 1.842, Peak mem 11.614 GB
+Iter 10960: Train loss 0.08179391, Learning Rate 5.256e-05, It/sec 1.845, Peak mem 11.614 GB
+Iter 11040: Train loss 0.08410375, Learning Rate 5.196e-05, It/sec 1.840, Peak mem 11.614 GB
+Iter 11120: Train loss 0.08425893, Learning Rate 5.136e-05, It/sec 1.843, Peak mem 11.615 GB
+Iter 11200: Train loss 0.08234535, Learning Rate 5.076e-05, It/sec 1.848, Peak mem 11.615 GB
+Iter 11200: Val loss 0.1116, Val took 39.242s
+Iter 11280: Train loss 0.08465490, Learning Rate 5.015e-05, It/sec 1.862, Peak mem 11.615 GB
+Iter 11360: Train loss 0.09216517, Learning Rate 4.955e-05, It/sec 1.894, Peak mem 11.615 GB
+Iter 11440: Train loss 0.09712537, Learning Rate 4.895e-05, It/sec 1.893, Peak mem 11.615 GB
+Iter 11520: Train loss 0.09091610, Learning Rate 4.835e-05, It/sec 1.878, Peak mem 11.615 GB
+Iter 11600: Train loss 0.06808973, Learning Rate 4.775e-05, It/sec 1.879, Peak mem 11.615 GB
+Iter 11680: Train loss 0.06686715, Learning Rate 4.716e-05, It/sec 1.884, Peak mem 11.615 GB
+Iter 11760: Train loss 0.08572506, Learning Rate 4.656e-05, It/sec 1.897, Peak mem 11.615 GB
+Iter 11840: Train loss 0.06273368, Learning Rate 4.596e-05, It/sec 1.892, Peak mem 11.615 GB
+Iter 11920: Train loss 0.08036872, Learning Rate 4.537e-05, It/sec 1.884, Peak mem 11.615 GB
+Iter 12000: Train loss 0.06254125, Learning Rate 4.477e-05, It/sec 1.892, Peak mem 11.615 GB
+Iter 12000: Val loss 0.1204, Val took 39.085s
+Iter 12000: Val decoded field accuracy 0.8233, whole-label accuracy 0.4200, parse failures 2/100, took 27.111s
+Iter 12080: Train loss 0.09919695, Learning Rate 4.418e-05, It/sec 1.892, Peak mem 11.615 GB
+Iter 12160: Train loss 0.06309567, Learning Rate 4.359e-05, It/sec 1.878, Peak mem 11.615 GB
+Iter 12240: Train loss 0.07467200, Learning Rate 4.300e-05, It/sec 1.890, Peak mem 11.615 GB
+Iter 12320: Train loss 0.09067498, Learning Rate 4.241e-05, It/sec 1.881, Peak mem 11.615 GB
+Iter 12400: Train loss 0.08103076, Learning Rate 4.182e-05, It/sec 1.890, Peak mem 11.615 GB
+Iter 12480: Train loss 0.09214873, Learning Rate 4.124e-05, It/sec 1.885, Peak mem 11.615 GB
+Iter 12560: Train loss 0.05539048, Learning Rate 4.065e-05, It/sec 1.840, Peak mem 11.615 GB
+Iter 12640: Train loss 0.06510071, Learning Rate 4.007e-05, It/sec 1.824, Peak mem 11.615 GB
+Iter 12720: Train loss 0.07025607, Learning Rate 3.949e-05, It/sec 1.843, Peak mem 11.615 GB
+Iter 12800: Train loss 0.08188744, Learning Rate 3.891e-05, It/sec 1.852, Peak mem 11.615 GB
+Iter 12800: Val loss 0.1137, Val took 38.942s
+Iter 12880: Train loss 0.07967572, Learning Rate 3.834e-05, It/sec 1.881, Peak mem 11.615 GB
+Iter 12960: Train loss 0.07194576, Learning Rate 3.776e-05, It/sec 1.899, Peak mem 11.615 GB
+Iter 13040: Train loss 0.06134583, Learning Rate 3.719e-05, It/sec 1.906, Peak mem 11.615 GB
+Iter 13120: Train loss 0.06599651, Learning Rate 3.663e-05, It/sec 1.883, Peak mem 11.615 GB
+Iter 13200: Train loss 0.08684868, Learning Rate 3.606e-05, It/sec 1.890, Peak mem 11.615 GB
+Iter 13280: Train loss 0.07357587, Learning Rate 3.550e-05, It/sec 1.891, Peak mem 11.615 GB
+Iter 13360: Train loss 0.06118354, Learning Rate 3.494e-05, It/sec 1.894, Peak mem 11.615 GB
+Iter 13440: Train loss 0.06942270, Learning Rate 3.438e-05, It/sec 1.889, Peak mem 11.615 GB
+Iter 13520: Train loss 0.06407787, Learning Rate 3.382e-05, It/sec 1.891, Peak mem 11.615 GB
+Iter 13600: Train loss 0.09125325, Learning Rate 3.327e-05, It/sec 1.850, Peak mem 11.615 GB
+Iter 13600: Val loss 0.1101, Val took 39.649s
+Iter 13680: Train loss 0.06761575, Learning Rate 3.272e-05, It/sec 1.876, Peak mem 11.615 GB
+Iter 13760: Train loss 0.07203906, Learning Rate 3.218e-05, It/sec 1.883, Peak mem 11.615 GB
+Iter 13840: Train loss 0.07347531, Learning Rate 3.164e-05, It/sec 1.901, Peak mem 11.615 GB
+Iter 13920: Train loss 0.08175536, Learning Rate 3.110e-05, It/sec 1.897, Peak mem 11.615 GB
+Iter 14000: Train loss 0.04840254, Learning Rate 3.056e-05, It/sec 1.897, Peak mem 11.615 GB
+Iter 14080: Train loss 0.05840471, Learning Rate 3.003e-05, It/sec 1.893, Peak mem 11.615 GB
+Iter 14160: Train loss 0.05986069, Learning Rate 2.950e-05, It/sec 1.897, Peak mem 11.615 GB
+Iter 14240: Train loss 0.07117299, Learning Rate 2.898e-05, It/sec 1.900, Peak mem 11.615 GB
+Iter 14320: Train loss 0.04025180, Learning Rate 2.846e-05, It/sec 1.891, Peak mem 11.615 GB
+Iter 14400: Train loss 0.05366030, Learning Rate 2.794e-05, It/sec 1.884, Peak mem 11.615 GB
+Iter 14400: Val loss 0.1012, Val took 39.098s
+Iter 14480: Train loss 0.06566931, Learning Rate 2.743e-05, It/sec 1.855, Peak mem 11.615 GB
+Iter 14560: Train loss 0.04041516, Learning Rate 2.692e-05, It/sec 1.898, Peak mem 11.615 GB
+Iter 14640: Train loss 0.05742620, Learning Rate 2.641e-05, It/sec 1.900, Peak mem 11.615 GB
+Iter 14720: Train loss 0.05884948, Learning Rate 2.591e-05, It/sec 1.893, Peak mem 11.615 GB
+Iter 14800: Train loss 0.04692062, Learning Rate 2.541e-05, It/sec 1.893, Peak mem 11.615 GB
+Iter 14880: Train loss 0.06506287, Learning Rate 2.492e-05, It/sec 1.895, Peak mem 11.615 GB
+Iter 14960: Train loss 0.04725825, Learning Rate 2.443e-05, It/sec 1.864, Peak mem 11.615 GB
+Iter 15040: Train loss 0.07147401, Learning Rate 2.395e-05, It/sec 1.870, Peak mem 11.615 GB
+Iter 15120: Train loss 0.05524402, Learning Rate 2.347e-05, It/sec 1.884, Peak mem 11.615 GB
+Iter 15200: Train loss 0.05789022, Learning Rate 2.300e-05, It/sec 1.878, Peak mem 11.615 GB
+Iter 15200: Val loss 0.0911, Val took 39.150s
+Iter 15280: Train loss 0.08031371, Learning Rate 2.253e-05, It/sec 1.892, Peak mem 11.615 GB
+Iter 15360: Train loss 0.05405025, Learning Rate 2.207e-05, It/sec 1.902, Peak mem 11.615 GB
+Iter 15440: Train loss 0.09624984, Learning Rate 2.161e-05, It/sec 1.908, Peak mem 11.615 GB
+Iter 15520: Train loss 0.04400962, Learning Rate 2.115e-05, It/sec 1.854, Peak mem 11.615 GB
+Iter 15600: Train loss 0.03936624, Learning Rate 2.070e-05, It/sec 1.881, Peak mem 11.615 GB
+Iter 15680: Train loss 0.07114976, Learning Rate 2.026e-05, It/sec 1.846, Peak mem 11.615 GB
+Iter 15760: Train loss 0.05228834, Learning Rate 1.982e-05, It/sec 1.859, Peak mem 11.615 GB
+Iter 15840: Train loss 0.06242279, Learning Rate 1.938e-05, It/sec 1.840, Peak mem 11.615 GB
+Iter 15920: Train loss 0.03664074, Learning Rate 1.896e-05, It/sec 1.847, Peak mem 11.615 GB
+Iter 16000: Train loss 0.05871872, Learning Rate 1.853e-05, It/sec 1.851, Peak mem 11.615 GB
+Iter 16000: Val loss 0.0881, Val took 39.807s
+Iter 16000: Val decoded field accuracy 0.8600, whole-label accuracy 0.5200, parse failures 1/100, took 27.765s
+Iter 16080: Train loss 0.06048059, Learning Rate 1.811e-05, It/sec 1.809, Peak mem 11.615 GB
+Iter 16160: Train loss 0.04645711, Learning Rate 1.770e-05, It/sec 1.855, Peak mem 11.615 GB
+Iter 16240: Train loss 0.05208338, Learning Rate 1.729e-05, It/sec 1.871, Peak mem 11.615 GB
+Iter 16320: Train loss 0.03828868, Learning Rate 1.689e-05, It/sec 1.852, Peak mem 11.615 GB
+Iter 16400: Train loss 0.08524615, Learning Rate 1.650e-05, It/sec 1.855, Peak mem 11.615 GB
+Iter 16480: Train loss 0.07857063, Learning Rate 1.611e-05, It/sec 1.848, Peak mem 11.615 GB
+Iter 16560: Train loss 0.06294842, Learning Rate 1.572e-05, It/sec 1.867, Peak mem 11.615 GB
+Iter 16640: Train loss 0.06529502, Learning Rate 1.535e-05, It/sec 1.864, Peak mem 11.615 GB
+Iter 16720: Train loss 0.04263116, Learning Rate 1.498e-05, It/sec 1.868, Peak mem 11.615 GB
+Iter 16800: Train loss 0.05248963, Learning Rate 1.461e-05, It/sec 1.857, Peak mem 11.615 GB
+Iter 16800: Val loss 0.0861, Val took 39.273s
+Iter 16880: Train loss 0.06634844, Learning Rate 1.425e-05, It/sec 1.871, Peak mem 11.615 GB
+Iter 16960: Train loss 0.05376217, Learning Rate 1.390e-05, It/sec 1.859, Peak mem 11.615 GB
+Iter 17040: Train loss 0.05487963, Learning Rate 1.355e-05, It/sec 1.877, Peak mem 11.615 GB
+Iter 17120: Train loss 0.05303700, Learning Rate 1.321e-05, It/sec 1.879, Peak mem 11.615 GB
+Iter 17200: Train loss 0.03643975, Learning Rate 1.287e-05, It/sec 1.869, Peak mem 11.615 GB
+Iter 17280: Train loss 0.04736063, Learning Rate 1.254e-05, It/sec 1.869, Peak mem 11.615 GB
+Iter 17360: Train loss 0.04257157, Learning Rate 1.222e-05, It/sec 1.861, Peak mem 11.615 GB
+Iter 17440: Train loss 0.06250064, Learning Rate 1.191e-05, It/sec 1.839, Peak mem 11.615 GB
+Iter 17520: Train loss 0.03262882, Learning Rate 1.160e-05, It/sec 1.852, Peak mem 11.615 GB
+Iter 17600: Train loss 0.04637396, Learning Rate 1.129e-05, It/sec 1.852, Peak mem 11.615 GB
+Iter 17600: Val loss 0.0835, Val took 39.061s
+Iter 17680: Train loss 0.04880690, Learning Rate 1.100e-05, It/sec 1.845, Peak mem 11.615 GB
+Iter 17760: Train loss 0.02578609, Learning Rate 1.071e-05, It/sec 1.880, Peak mem 11.615 GB
+Iter 17840: Train loss 0.03903746, Learning Rate 1.043e-05, It/sec 1.858, Peak mem 11.615 GB
+Iter 17920: Train loss 0.05749937, Learning Rate 1.015e-05, It/sec 1.874, Peak mem 11.615 GB
+Iter 18000: Train loss 0.04501865, Learning Rate 9.881e-06, It/sec 1.871, Peak mem 11.615 GB
+Iter 18080: Train loss 0.06005414, Learning Rate 9.619e-06, It/sec 1.854, Peak mem 11.615 GB
+Iter 18160: Train loss 0.04291310, Learning Rate 9.363e-06, It/sec 1.876, Peak mem 11.615 GB
+Iter 18240: Train loss 0.05372516, Learning Rate 9.115e-06, It/sec 1.856, Peak mem 11.615 GB
+Iter 18320: Train loss 0.03986185, Learning Rate 8.873e-06, It/sec 1.873, Peak mem 11.615 GB
+Iter 18400: Train loss 0.04519846, Learning Rate 8.639e-06, It/sec 1.866, Peak mem 11.615 GB
+Iter 18400: Val loss 0.0836, Val took 39.233s
+Iter 18480: Train loss 0.04138990, Learning Rate 8.411e-06, It/sec 1.867, Peak mem 11.615 GB
+Iter 18560: Train loss 0.06003308, Learning Rate 8.191e-06, It/sec 1.854, Peak mem 11.615 GB
+Iter 18640: Train loss 0.05115229, Learning Rate 7.978e-06, It/sec 1.832, Peak mem 11.615 GB
+Iter 18720: Train loss 0.04400279, Learning Rate 7.772e-06, It/sec 1.852, Peak mem 11.615 GB
+Iter 18800: Train loss 0.06610130, Learning Rate 7.573e-06, It/sec 1.824, Peak mem 11.615 GB
+Iter 18880: Train loss 0.04096920, Learning Rate 7.381e-06, It/sec 1.840, Peak mem 11.615 GB
+Iter 18960: Train loss 0.04758127, Learning Rate 7.196e-06, It/sec 1.856, Peak mem 11.615 GB
+Iter 19040: Train loss 0.05690077, Learning Rate 7.019e-06, It/sec 1.729, Peak mem 11.615 GB
+Iter 19120: Train loss 0.04989706, Learning Rate 6.849e-06, It/sec 1.791, Peak mem 11.615 GB
+Iter 19200: Train loss 0.04926430, Learning Rate 6.687e-06, It/sec 1.799, Peak mem 11.615 GB
+Iter 19200: Val loss 0.0804, Val took 41.041s
+Iter 19280: Train loss 0.04351171, Learning Rate 6.531e-06, It/sec 1.706, Peak mem 11.615 GB
+Iter 19360: Train loss 0.04822702, Learning Rate 6.384e-06, It/sec 1.737, Peak mem 11.615 GB
+Iter 19440: Train loss 0.03554682, Learning Rate 6.243e-06, It/sec 1.768, Peak mem 11.615 GB
+Iter 19520: Train loss 0.05410389, Learning Rate 6.110e-06, It/sec 1.778, Peak mem 11.615 GB
+Iter 19600: Train loss 0.04429780, Learning Rate 5.984e-06, It/sec 1.764, Peak mem 11.615 GB
+Iter 19680: Train loss 0.04217347, Learning Rate 5.866e-06, It/sec 1.751, Peak mem 11.615 GB
+Iter 19760: Train loss 0.03284243, Learning Rate 5.756e-06, It/sec 1.771, Peak mem 11.615 GB
+Iter 19840: Train loss 0.04384410, Learning Rate 5.653e-06, It/sec 1.759, Peak mem 11.615 GB
+Iter 19920: Train loss 0.07031409, Learning Rate 5.557e-06, It/sec 1.766, Peak mem 11.615 GB
+Iter 20000: Train loss 0.04231058, Learning Rate 5.469e-06, It/sec 1.756, Peak mem 11.615 GB
+Iter 20000: Val loss 0.0788, Val took 40.883s
+Iter 20000: Val decoded field accuracy 0.8833, whole-label accuracy 0.5800, parse failures 1/100, took 27.546s
+Iter 20080: Train loss 0.04507515, Learning Rate 5.388e-06, It/sec 1.855, Peak mem 11.615 GB
+Iter 20160: Train loss 0.06479459, Learning Rate 5.315e-06, It/sec 1.911, Peak mem 11.615 GB
+Iter 20240: Train loss 0.06051659, Learning Rate 5.250e-06, It/sec 1.915, Peak mem 11.615 GB
+Iter 20320: Train loss 0.06300033, Learning Rate 5.192e-06, It/sec 1.915, Peak mem 11.615 GB
+Iter 20400: Train loss 0.05813798, Learning Rate 5.142e-06, It/sec 1.910, Peak mem 11.615 GB
+Iter 20480: Train loss 0.04370620, Learning Rate 5.099e-06, It/sec 1.838, Peak mem 11.615 GB
+Iter 20560: Train loss 0.05630765, Learning Rate 5.064e-06, It/sec 1.790, Peak mem 11.615 GB
+Iter 20640: Train loss 0.03408933, Learning Rate 5.037e-06, It/sec 1.798, Peak mem 11.615 GB
+Iter 20720: Train loss 0.07204052, Learning Rate 5.017e-06, It/sec 1.788, Peak mem 11.615 GB
+Iter 20800: Train loss 0.05140672, Learning Rate 5.005e-06, It/sec 1.785, Peak mem 11.615 GB
+Iter 20800: Val loss 0.0764, Val took 40.748s
+Iter 20880: Train loss 0.03122537, Learning Rate 5.000e-06, It/sec 1.713, Peak mem 11.813 GB
+Iter 20880: Val loss 0.0763, Val took 40.596s
+Iter 20880: Val decoded field accuracy 0.8850, whole-label accuracy 0.5700, parse failures 1/100, took 28.067s
+Saved final weights to runs/donut/donut_full_896/checkpoints/final
